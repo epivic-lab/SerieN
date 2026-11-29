@@ -1,6 +1,6 @@
 # Inventario degli asset 3D di SerieN
 
-Rilevazione Drive del **19 novembre 2026**. Nelle cinque sottocartelle sono presenti **27 file**, di cui 20 GLB e 7 ZIP. Due modelli sono già integrati in `main`. La Union Pacific Big Boy è l’unico rotabile in lavorazione.
+Rilevazione Drive del **19 novembre 2026**. Nelle cinque sottocartelle sono presenti **27 file**, di cui 20 GLB e 7 ZIP. Tre modelli sono ora integrati in `main` (BR 01, Henschel, Big Boy). La Reading I10sa è il rotabile in audit L03-A; Big Boy rilasciata e accettata dall’utente il 29 novembre 2026.
 
 Le intestazioni riprendono i nomi esatti delle cartelle nella libreria Drive fornita dall’utente. Le dimensioni sono espresse in MB decimali. Le licenze esplicitate sono state lette dai sorgenti o dalle attribuzioni versionate. Per le altre voci restano da verificare licenza, provenienza e possibilità di ridistribuzione prima dell’integrazione.
 
@@ -16,7 +16,7 @@ La sequenza delle altre voci è da definire.
 | File sorgente | MB | Stato | Verifica per la ripresa |
 | --- | ---: | --- | --- |
 | `steam_locomotive_union_pacific_bigboy.glb` | 125,11 | Rilasciata · L02-I | Catalogo/runtime, tender fisso; [handoff](BIG_BOY_FINAL_REPORT.md) e [PR di rilascio](https://github.com/epivic-lab/SerieN/pull/29). |
-| `reading_i10sa_steam_locomotive.glb` | 34,94 | Da lavorare | Verificare scala, rapporto motrice–tender e parti del biellismo. |
+| `reading_i10sa_steam_locomotive.glb` | 34,94 | Audit L03-A completato | [Rapporto](../_active/rolling-stock/evidence/L03-A/README.md): 436.066 triangoli veicolo, zero clip, CC BY-NC 4.0 dichiarata; scala e rig da qualificare. |
 | `br52_steam_locomotive_animation.glb` | 29,93 | Da lavorare | Ispezionare le clip e verificare la sincronizzazione alla distanza percorsa. |
 | `steam_locomotive_drb_baureihe_50.glb` | 2,21 | Da lavorare | Verificare suddivisione motrice/tender, ruote e bielle. |
 | `diesel_locomotive_tep70.glb` | 34,16 | Da lavorare | Verificare carrelli, assi di rotazione e costo delle texture. |

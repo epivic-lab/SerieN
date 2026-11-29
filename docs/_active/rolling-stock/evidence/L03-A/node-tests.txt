@@ -1,0 +1,2971 @@
+
+> serien@0.12.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: unauthenticated never calls authorization RPC
+ok 1 - unauthenticated never calls authorization RPC
+  ---
+  duration_ms: 0.370667
+  ...
+# Subtest: server-authorized, verified session unlocks
+ok 2 - server-authorized, verified session unlocks
+  ---
+  duration_ms: 0.081458
+  ...
+# Subtest: server-denied identity cannot unlock
+ok 3 - server-denied identity cannot unlock
+  ---
+  duration_ms: 0.057833
+  ...
+# Subtest: RPC errors are fail-closed
+ok 4 - RPC errors are fail-closed
+  ---
+  duration_ms: 0.059833
+  ...
+# Subtest: identity errors are fail-closed
+ok 5 - identity errors are fail-closed
+  ---
+  duration_ms: 0.420375
+  ...
+# Subtest: a missing session is fail-closed
+ok 6 - a missing session is fail-closed
+  ---
+  duration_ms: 0.053417
+  ...
+# Subtest: bound auxiliary wheels match 5C signed rotations through loading, release and same-size child replacement
+ok 7 - bound auxiliary wheels match 5C signed rotations through loading, release and same-size child replacement
+  ---
+  duration_ms: 2.649416
+  ...
+# Subtest: Kenney assets include the CC0 license and all referenced local textures
+ok 8 - Kenney assets include the CC0 license and all referenced local textures
+  ---
+  duration_ms: 2.172458
+  ...
+# {"scenario":"legacy","samples":55666,"rawMaxDegrees":0.11479649440422358,"fixedMaxDegrees":0.05841862185001646}
+# {"scenario":"v06","samples":53746,"rawMaxDegrees":0.7572765457760039,"fixedMaxDegrees":0.09259111650064977}
+# Subtest: Big Boy Follow: legacy curve vertices stay continuous forward/reverse without moving the railway
+ok 9 - Big Boy Follow: legacy curve vertices stay continuous forward/reverse without moving the railway
+  ---
+  duration_ms: 97.408458
+  ...
+# Subtest: Big Boy Follow: v06 curve vertices stay continuous forward/reverse without moving the railway
+ok 10 - Big Boy Follow: v06 curve vertices stay continuous forward/reverse without moving the railway
+  ---
+  duration_ms: 85.971458
+  ...
+# Subtest: actual Big Boy has 19 animated axles, closes linkage and releases instance geometry
+ok 11 - actual Big Boy has 19 animated axles, closes linkage and releases instance geometry
+  ---
+  duration_ms: 58.932875
+  ...
+# Subtest: articulated envelope participates in conflicts at the tender and locomotive
+ok 12 - articulated envelope participates in conflicts at the tender and locomotive
+  ---
+  duration_ms: 47.68675
+  ...
+# Subtest: fixed tender cannot be detached and external coupling does not mutate fleet
+ok 13 - fixed tender cannot be detached and external coupling does not mutate fleet
+  ---
+  duration_ms: 46.560666
+  ...
+# Subtest: articulated envelope contains rendered mesh vertices on R249 both ways
+ok 14 - articulated envelope contains rendered mesh vertices on R249 both ways
+  ---
+  duration_ms: 247.988917
+  ...
+# Subtest: real Big Boy envelope stops a head-on train before penetration
+ok 15 - real Big Boy envelope stops a head-on train before penetration
+  ---
+  duration_ms: 51.598875
+  ...
+# Subtest: BR 01 uses the mounted pitch while both protected rectangles cover the gap
+ok 16 - BR 01 uses the mounted pitch while both protected rectangles cover the gap
+  ---
+  duration_ms: 2.21875
+  ...
+# Subtest: fixed members stay on their respective pins and stow on release
+ok 17 - fixed members stay on their respective pins and stow on release
+  ---
+  duration_ms: 0.537875
+  ...
+# Subtest: BR 01 opposing trains stop before physical envelopes touch and rejected steps retain distance
+ok 18 - BR 01 opposing trains stop before physical envelopes touch and rejected steps retain distance
+  ---
+  duration_ms: 12.103167
+  ...
+# Subtest: verified lazy cache avoids repeat transfer and coalesces parallel requests
+ok 19 - verified lazy cache avoids repeat transfer and coalesces parallel requests
+  ---
+  duration_ms: 13.319084
+  ...
+# Subtest: install caches shell only; activation preserves another application and unchanged resources
+ok 20 - install caches shell only; activation preserves another application and unchanged resources
+  ---
+  duration_ms: 2.029833
+  ...
+# Subtest: new release downloads only changed content; failed update keeps prior shell
+ok 21 - new release downloads only changed content; failed update keeps prior shell
+  ---
+  duration_ms: 5.209833
+  ...
+# Subtest: bad hashes, missing resources never enter cache; storage failures fall back to verified network
+ok 22 - bad hashes, missing resources never enter cache; storage failures fall back to verified network
+  ---
+  duration_ms: 4.492875
+  ...
+# Subtest: Auth, API, cross-origin, range and unknown query requests bypass cache
+ok 23 - Auth, API, cross-origin, range and unknown query requests bypass cache
+  ---
+  duration_ms: 0.456208
+  ...
+# Subtest: prepared broad phase agrees with the frozen 5C SAT for rotations, corners, contact, crossing and separated envelopes
+ok 24 - prepared broad phase agrees with the frozen 5C SAT for rotations, corners, contact, crossing and separated envelopes
+  ---
+  duration_ms: 40.883208
+  ...
+# Subtest: prepared per-step geometry preserves 5C fleet trajectories, atomic rollback and commands
+ok 25 - prepared per-step geometry preserves 5C fleet trajectories, atomic rollback and commands
+  ---
+  duration_ms: 572.386208
+  ...
+# Subtest: broad bounds retain the 5C corner contact within its SAT tolerance
+ok 26 - broad bounds retain the 5C corner contact within its SAT tolerance
+  ---
+  duration_ms: 0.102333
+  ...
+# Subtest: native pitch stays unchanged; imported pairs compact to their individual couplers
+ok 27 - native pitch stays unchanged; imported pairs compact to their individual couplers
+  ---
+  duration_ms: 0.647583
+  ...
+# Subtest: partial loading and switching back use active metadata without a fixed imported pitch
+ok 28 - partial loading and switching back use active metadata without a fixed imported pitch
+  ---
+  duration_ms: 0.260667
+  ...
+# Subtest: compact consists stay on the route across crossovers and reverse to the same positions
+ok 29 - compact consists stay on the route across crossovers and reverse to the same positions
+  ---
+  duration_ms: 5.466458
+  ...
+# Subtest: detach and immediate recouple preserve the compact wagon position
+ok 30 - detach and immediate recouple preserve the compact wagon position
+  ---
+  duration_ms: 0.82925
+  ...
+# Subtest: compact maximum-sized Kenney bodies remain separate on the R249 curve
+ok 31 - compact maximum-sized Kenney bodies remain separate on the R249 curve
+  ---
+  duration_ms: 0.074875
+  ...
+# Subtest: catalog definitions, planned vehicles, physical groups and duplicate off-scene records never share identities or state
+ok 32 - catalog definitions, planned vehicles, physical groups and duplicate off-scene records never share identities or state
+  ---
+  duration_ms: 1.476791
+  ...
+# Subtest: reservations are exclusive for an exact confirmed project slot, with same-model instances independent
+ok 33 - reservations are exclusive for an exact confirmed project slot, with same-model instances independent
+  ---
+  duration_ms: 0.368541
+  ...
+# Subtest: invalid models, identities, wrong model and non-confirmed targets reject without partial mutations
+ok 34 - invalid models, identities, wrong model and non-confirmed targets reject without partial mutations
+  ---
+  duration_ms: 0.335584
+  ...
+# Subtest: cancelled M2 edits keep reservations; confirmed reorder, name and orientation retain the original slot identity
+ok 35 - cancelled M2 edits keep reservations; confirmed reorder, name and orientation retain the original slot identity
+  ---
+  duration_ms: 0.324625
+  ...
+# Subtest: confirmed removal releases only obsolete references and never rebinds to an identical model
+ok 36 - confirmed removal releases only obsolete references and never rebinds to an identical model
+  ---
+  duration_ms: 0.228791
+  ...
+# Subtest: a missing project or changed model releases a reservation without changing project data
+ok 37 - a missing project or changed model releases a reservation without changing project data
+  ---
+  duration_ms: 0.089792
+  ...
+# Subtest: copied real projects keep physical source references while the depot holds only a virtual planning relation
+ok 38 - copied real projects keep physical source references while the depot holds only a virtual planning relation
+  ---
+  duration_ms: 0.220083
+  ...
+# Subtest: railway projection preserves UUID through detach/recouple and reset refreshes generations, without absorbing real stock
+ok 39 - railway projection preserves UUID through detach/recouple and reset refreshes generations, without absorbing real stock
+  ---
+  duration_ms: 0.277459
+  ...
+# Subtest: duplicate/generated wrong-namespace IDs are rejected atomically and dispose releases inventory state
+ok 40 - duplicate/generated wrong-namespace IDs are rejected atomically and dispose releases inventory state
+  ---
+  duration_ms: 0.26725
+  ...
+# Subtest: fleet commands match historical state transitions/messages for legacy and catalogued consists
+ok 41 - fleet commands match historical state transitions/messages for legacy and catalogued consists
+  ---
+  duration_ms: 2.193208
+  ...
+# Subtest: detach/recouple transfers exactly the same physical group at the same route position
+ok 42 - detach/recouple transfers exactly the same physical group at the same route position
+  ---
+  duration_ms: 0.199708
+  ...
+# Subtest: blocked coupling preserves identities and counts when distant, reversed, full or without room
+ok 43 - blocked coupling preserves identities and counts when distant, reversed, full or without room
+  ---
+  duration_ms: 0.250417
+  ...
+# Subtest: simple commands preserve missing-ID behavior and stop every fleet member
+ok 44 - simple commands preserve missing-ID behavior and stop every fleet member
+  ---
+  duration_ms: 0.087833
+  ...
+# Subtest: Home framing contains all eight physical base corners, including the previously clipped lower right corner
+ok 45 - Home framing contains all eight physical base corners, including the previously clipped lower right corner
+  ---
+  duration_ms: 1.159542
+  ...
+# Subtest: polished rail heads and weathered webs have distinct PBR properties without moving rail geometry
+ok 46 - polished rail heads and weathered webs have distinct PBR properties without moving rail geometry
+  ---
+  duration_ms: 2.967625
+  ...
+# Subtest: ballast and terrain textures are reproducible and distinguish sRGB albedo from linear height/roughness
+ok 47 - ballast and terrain textures are reproducible and distinguish sRGB albedo from linear height/roughness
+  ---
+  duration_ms: 61.559292
+  ...
+# Subtest: tightened shadow camera contains the complete table and tallest scenery with a low contact bias
+ok 48 - tightened shadow camera contains the complete table and tallest scenery with a low contact bias
+  ---
+  duration_ms: 0.456084
+  ...
+# Subtest: STOP observation is read only and distinguishes braking, parked/manual, unknown position and physical guards
+ok 49 - STOP observation is read only and distinguishes braking, parked/manual, unknown position and physical guards
+  ---
+  duration_ms: 5.0665
+  ...
+# Subtest: STOP transition durations, continuity, reduced motion and bounded micro overshoot
+ok 50 - STOP transition durations, continuity, reduced motion and bounded micro overshoot
+  ---
+  duration_ms: 0.26425
+  ...
+# Subtest: one global bell, gesture gate, mute, immediate silence, interrupted resume and idempotent cleanup
+ok 51 - one global bell, gesture gate, mute, immediate silence, interrupted resume and idempotent cleanup
+  ---
+  duration_ms: 0.274416
+  ...
+# Subtest: Henschel model normalizes a source to N scale and preserves traction metadata
+ok 52 - Henschel model normalizes a source to N scale and preserves traction metadata
+  ---
+  duration_ms: 3.099042
+  ...
+# Subtest: Henschel refuses empty and invalid sources
+ok 53 - Henschel refuses empty and invalid sources
+  ---
+  duration_ms: 0.200083
+  ...
+# Subtest: actual GLB geometry separates six physical wheels and animates their rotation
+ok 54 - actual GLB geometry separates six physical wheels and animates their rotation
+  ---
+  duration_ms: 8.744125
+  ...
+# Subtest: forest generation is deterministic with railway and building clearance
+ok 55 - forest generation is deterministic with railway and building clearance
+  ---
+  duration_ms: 392.526916
+  ...
+# Subtest: terrain stays flat on tracks and underneath buildings
+ok 56 - terrain stays flat on tracks and underneath buildings
+  ---
+  duration_ms: 361.815833
+  ...
+# Subtest: landscape heights remain finite and below scenic ceiling
+ok 57 - landscape heights remain finite and below scenic ceiling
+  ---
+  duration_ms: 352.406542
+  ...
+# Subtest: seeded random does not depend on frame rate or browser random state
+ok 58 - seeded random does not depend on frame rate or browser random state
+  ---
+  duration_ms: 0.118083
+  ...
+# Subtest: station and yard presets converge without touching the railway
+ok 59 - station and yard presets converge without touching the railway
+  ---
+  duration_ms: 6.717375
+  ...
+# Subtest: camera transitions use elapsed real time, independent of frame frequency
+ok 60 - camera transitions use elapsed real time, independent of frame frequency
+  ---
+  duration_ms: 0.879291
+  ...
+# Subtest: follow changes target for the selected train; a manual orbit cancels it
+ok 61 - follow changes target for the selected train; a manual orbit cancels it
+  ---
+  duration_ms: 2.0545
+  ...
+# Subtest: eye stays above terrain and rotated building footprints, while target pan is bounded
+ok 62 - eye stays above terrain and rotated building footprints, while target pan is bounded
+  ---
+  duration_ms: 0.125375
+  ...
+# Subtest: invalid poses cannot produce NaNs, and dispose removes gesture handling
+ok 63 - invalid poses cannot produce NaNs, and dispose removes gesture handling
+  ---
+  duration_ms: 0.136917
+  ...
+# Subtest: perspective camera supports all presets and follow with finite projections
+ok 64 - perspective camera supports all presets and follow with finite projections
+  ---
+  duration_ms: 2.336292
+  ...
+# Subtest: minimap focus centres once on the clicked locomotive and preserves manual control
+ok 65 - minimap focus centres once on the clicked locomotive and preserves manual control
+  ---
+  duration_ms: 0.728833
+  ...
+# Subtest: held follow arrows integrate by time, keep the train centered and reset on re-entry
+ok 66 - held follow arrows integrate by time, keep the train centered and reset on re-entry
+  ---
+  duration_ms: 0.585625
+  ...
+# Subtest: V06 locomotive heading used by Follow stays continuous through vertices in either direction
+ok 67 - V06 locomotive heading used by Follow stays continuous through vertices in either direction
+  ---
+  duration_ms: 4.157125
+  ...
+# Subtest: Follow adjusts distance, holds it on release, and can descend below the layout
+ok 68 - Follow adjusts distance, holds it on release, and can descend below the layout
+  ---
+  duration_ms: 0.382792
+  ...
+# Subtest: canonical source preserves all XML identifiers, contracts only two zero connectors and documents small joins
+ok 69 - canonical source preserves all XML identifiers, contracts only two zero connectors and documents small joins
+  ---
+  duration_ms: 1.671292
+  ...
+# Subtest: all three nominal Kato loops close in both senses for three complete laps without jumps
+ok 70 - all three nominal Kato loops close in both senses for three complete laps without jumps
+  ---
+  duration_ms: 16.298209
+  ...
+# Subtest: all eight switches route every entrance in both states; single turnout B-C traversal is impossible
+ok 71 - all eight switches route every entrance in both states; single turnout B-C traversal is impossible
+  ---
+  duration_ms: 0.452
+  ...
+# Subtest: both crossover diagonals are traversable in either sense and do not join at the diamond
+ok 72 - both crossover diagonals are traversable in either sense and do not join at the diamond
+  ---
+  duration_ms: 0.44275
+  ...
+# Subtest: every terminal is accessible from the inner mainline with a documented static switch setting and can reverse
+ok 73 - every terminal is accessible from the inner mainline with a documented static switch setting and can reverse
+  ---
+  duration_ms: 9.559125
+  ...
+# Subtest: runaround main and alternate paths connect the same two toe leads with legal reversing maneuvers
+ok 74 - runaround main and alternate paths connect the same two toe leads with legal reversing maneuvers
+  ---
+  duration_ms: 0.903917
+  ...
+# Subtest: no parallel-track proximity or drawn crossing creates a graph junction
+ok 75 - no parallel-track proximity or drawn crossing creates a graph junction
+  ---
+  duration_ms: 18.054375
+  ...
+# Subtest: buffer stopping protects the complete consist and safe switch change trims only unoccupied cached ribbon
+ok 76 - buffer stopping protects the complete consist and safe switch change trims only unoccupied cached ribbon
+  ---
+  duration_ms: 0.120709
+  ...
+# Subtest: fixed-step simulation gives the same distance at different rendering rates
+ok 77 - fixed-step simulation gives the same distance at different rendering rates
+  ---
+  duration_ms: 0.674375
+  ...
+# Subtest: eight controls represent six distinct single turnouts and two complete crossover units
+ok 78 - eight controls represent six distinct single turnouts and two complete crossover units
+  ---
+  duration_ms: 0.549208
+  ...
+# Subtest: each loop previews the first real switch by graph distance in either direction
+ok 79 - each loop previews the first real switch by graph distance in either direction
+  ---
+  duration_ms: 28.008042
+  ...
+# Subtest: every WX entrance uses the real selection in both states, with exact five millimetre approach
+ok 80 - every WX entrance uses the real selection in both states, with exact five millimetre approach
+  ---
+  duration_ms: 2.19675
+  ...
+# Subtest: four terminals are real end nodes; reverse preview and wagon offsets follow actual ribbon
+ok 81 - four terminals are real end nodes; reverse preview and wagon offsets follow actual ribbon
+  ---
+  duration_ms: 0.143208
+  ...
+# Subtest: yard topology identifies both accesses and runaround branch switch states rather than old five-way junctions
+ok 82 - yard topology identifies both accesses and runaround branch switch states rather than old five-way junctions
+  ---
+  duration_ms: 0.141375
+  ...
+# Subtest: cached route conflicts stop prediction; safe reconciliation makes the current selection authoritative
+ok 83 - cached route conflicts stop prediction; safe reconciliation makes the current selection authoritative
+  ---
+  duration_ms: 4.644959
+  ...
+# Subtest: missing mapping and unavailable routing never invent destinations
+ok 84 - missing mapping and unavailable routing never invent destinations
+  ---
+  duration_ms: 0.095625
+  ...
+# Subtest: occupied switch bodies, incident tracks and braking envelopes block unsafe commands
+ok 85 - occupied switch bodies, incident tracks and braking envelopes block unsafe commands
+  ---
+  duration_ms: 0.187834
+  ...
+# Subtest: schematic and temporary red ribbon derive exactly from canonical paths without mutating rails
+ok 86 - schematic and temporary red ribbon derive exactly from canonical paths without mutating rails
+  ---
+  duration_ms: 19.463958
+  ...
+# Subtest: forest crown envelopes clear railway, landmarks, buildings and working surfaces
+ok 87 - forest crown envelopes clear railway, landmarks, buildings and working surfaces
+  ---
+  duration_ms: 615.055709
+  ...
+# Subtest: hard surfaces are level across their footprint and stay outside the railway envelope
+ok 88 - hard surfaces are level across their footprint and stay outside the railway envelope
+  ---
+  duration_ms: 6.042292
+  ...
+# Subtest: rear countryside and loading aisle integrate without moving railway or station
+ok 89 - rear countryside and loading aisle integrate without moving railway or station
+  ---
+  duration_ms: 17.061958
+  ...
+# Subtest: leaving Cinema releases the actual Bloom high-pass material from the renderer shader cache
+ok 90 - leaving Cinema releases the actual Bloom high-pass material from the renderer shader cache
+  ---
+  duration_ms: 1.152042
+  ...
+# Subtest: two sustained slow windows reduce high quality, a short spike does not
+ok 91 - two sustained slow windows reduce high quality, a short spike does not
+  ---
+  duration_ms: 0.871583
+  ...
+# Subtest: quality only recovers after sustained fast windows and does not oscillate with mixed load
+ok 92 - quality only recovers after sustained fast windows and does not oscillate with mixed load
+  ---
+  duration_ms: 1.573458
+  ...
+# Subtest: manual profiles including cinema always override automatic adaptation
+ok 93 - manual profiles including cinema always override automatic adaptation
+  ---
+  duration_ms: 0.563959
+  ...
+# Subtest: tab invisibility and first return frame cannot trigger a quality change
+ok 94 - tab invisibility and first return frame cannot trigger a quality change
+  ---
+  duration_ms: 0.188167
+  ...
+# Subtest: invalid timing samples are ignored and mode names are validated
+ok 95 - invalid timing samples are ignored and mode names are validated
+  ---
+  duration_ms: 0.227917
+  ...
+# Subtest: S5 Y-IN: every port/state and both Journey axes respect actual routing
+ok 96 - S5 Y-IN: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 32.445416
+  ...
+# Subtest: S5 Y-R1: every port/state and both Journey axes respect actual routing
+ok 97 - S5 Y-R1: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 16.786209
+  ...
+# Subtest: S5 Y-R2: every port/state and both Journey axes respect actual routing
+ok 98 - S5 Y-R2: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 14.143208
+  ...
+# Subtest: S5 Y-3: every port/state and both Journey axes respect actual routing
+ok 99 - S5 Y-3: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 10.406208
+  ...
+# Subtest: S5 Y-4: every port/state and both Journey axes respect actual routing
+ok 100 - S5 Y-4: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 12.160375
+  ...
+# Subtest: S5 Y-2: every port/state and both Journey axes respect actual routing
+ok 101 - S5 Y-2: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 10.32075
+  ...
+# Subtest: S5 WX-A: every port/state and both Journey axes respect actual routing
+ok 102 - S5 WX-A: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 37.883417
+  ...
+# Subtest: S5 WX-B: every port/state and both Journey axes respect actual routing
+ok 103 - S5 WX-B: every port/state and both Journey axes respect actual routing
+  ---
+  duration_ms: 28.364166
+  ...
+# Subtest: S5 high speed, tiny residual gap: bumper never crosses the first forbidden port, even with cached history
+ok 104 - S5 high speed, tiny residual gap: bumper never crosses the first forbidden port, even with cached history
+  ---
+  duration_ms: 0.730417
+  ...
+# Subtest: S5 cached unused route is revalidated and refreshed after a legal state change; no invented central WX junction
+ok 105 - S5 cached unused route is revalidated and refreshed after a legal state change; no invented central WX junction
+  ---
+  duration_ms: 0.516875
+  ...
+# Subtest: S5 UNKNOWN fails closed for raw unknown states, ambiguous/missing routes and malformed reservations
+ok 106 - S5 UNKNOWN fails closed for raw unknown states, ambiguous/missing routes and malformed reservations
+  ---
+  duration_ms: 0.28875
+  ...
+# Subtest: S5 foreign reservations stop before their interval, own reservations admit transit, release requires explicit rearm
+ok 107 - S5 foreign reservations stop before their interval, own reservations admit transit, release requires explicit rearm
+  ---
+  duration_ms: 0.950583
+  ...
+# Subtest: S5 recovery: aligned turnout and reverse away clear guard, manual stop and STOP ALL never auto-restart
+ok 108 - S5 recovery: aligned turnout and reverse away clear guard, manual stop and STOP ALL never auto-restart
+  ---
+  duration_ms: 0.515708
+  ...
+# Subtest: S5 large dt, background resume and frame rates cannot bypass admission; invalid dt rejected atomically
+ok 109 - S5 large dt, background resume and frame rates cannot bypass admission; invalid dt rejected atomically
+  ---
+  duration_ms: 15.047333
+  ...
+# Subtest: S5 terminal braking covers short and long consists in both directions; reversal leaves the buffer
+ok 110 - S5 terminal braking covers short and long consists in both directions; reversal leaves the buffer
+  ---
+  duration_ms: 7.463958
+  ...
+# Subtest: S5 predictive margin uses graph distance, not geometric proximity; full legal loops keep exact motion
+ok 111 - S5 predictive margin uses graph distance, not geometric proximity; full legal loops keep exact motion
+  ---
+  duration_ms: 85.327583
+  ...
+# Subtest: S5 reproduces and prevents the stale-history crossing admitted by the old engine
+ok 112 - S5 reproduces and prevents the stale-history crossing admitted by the old engine
+  ---
+  duration_ms: 0.412792
+  ...
+# Subtest: S5 occupation conflicts retain authoritative 5C rollback, including conflict introduced during approach
+ok 113 - S5 occupation conflicts retain authoritative 5C rollback, including conflict introduced during approach
+  ---
+  duration_ms: 0.559791
+  ...
+# Subtest: S5 predictive stop preserves existing operation locks and leaves a blocked switch correctable through the real dispatcher
+ok 114 - S5 predictive stop preserves existing operation locks and leaves a blocked switch correctable through the real dispatcher
+  ---
+  duration_ms: 8.340459
+  ...
+# Subtest: S5 UNKNOWN takes precedence at the same boundary, including inactive ports and directly touching turnouts
+ok 115 - S5 UNKNOWN takes precedence at the same boundary, including inactive ports and directly touching turnouts
+  ---
+  duration_ms: 1.782458
+  ...
+# Subtest: S5 assessment and admission are deterministic read-only core APIs, independent of graphics
+ok 116 - S5 assessment and admission are deterministic read-only core APIs, independent of graphics
+  ---
+  duration_ms: 8.207791
+  ...
+# Subtest: S5 occupation warning persists at rest and releases on departure without a phantom reservation
+ok 117 - S5 occupation warning persists at rest and releases on departure without a phantom reservation
+  ---
+  duration_ms: 4.241334
+  ...
+# Subtest: R01: adjacent-segment overlapping bodies conflict; parallel tracks remain independent
+ok 118 - R01: adjacent-segment overlapping bodies conflict; parallel tracks remain independent
+  ---
+  duration_ms: 0.564125
+  ...
+# Subtest: R02: detached coach keeps independent route history and occupation across turnout joint
+ok 119 - R02: detached coach keeps independent route history and occupation across turnout joint
+  ---
+  duration_ms: 0.41
+  ...
+# Subtest: R03: invalid inputs reject before mutation and valid clock updates still work
+ok 120 - R03: invalid inputs reject before mutation and valid clock updates still work
+  ---
+  duration_ms: 4.822875
+  ...
+# Subtest: derived layouts, positions, switch routes and safety match v0.12 across 180 fleet states
+ok 121 - derived layouts, positions, switch routes and safety match v0.12 across 180 fleet states
+  ---
+  duration_ms: 159.501458
+  ...
+# Subtest: read-only assistance can inspect frozen Journey ribbons and keeps actual velocity direction when braking
+ok 122 - read-only assistance can inspect frozen Journey ribbons and keeps actual velocity direction when braking
+  ---
+  duration_ms: 0.721584
+  ...
+# Subtest: A1: native front-on reproduction stops before any adjacent-edge envelope overlap, preserving rejected history and identity
+ok 123 - A1: native front-on reproduction stops before any adjacent-edge envelope overlap, preserving rejected history and identity
+  ---
+  duration_ms: 18.532834
+  ...
+# Subtest: frontals and following conflicts include short/long consists, stationary trains and both approach directions
+ok 124 - frontals and following conflicts include short/long consists, stationary trains and both approach directions
+  ---
+  duration_ms: 360.221958
+  ...
+# Subtest: candidate rollback cascades to followers and is independent of fleet iteration order
+ok 125 - candidate rollback cascades to followers and is independent of fleet iteration order
+  ---
+  duration_ms: 39.708667
+  ...
+# Subtest: swept envelopes detect a crossing between separated endpoints; parallel movement stays clear
+ok 126 - swept envelopes detect a crossing between separated endpoints; parallel movement stays clear
+  ---
+  duration_ms: 0.202333
+  ...
+# Subtest: three canonical loops allow simultaneous mixed directions and complete laps with no false parallel stop
+ok 127 - three canonical loops allow simultaneous mixed directions and complete laps with no false parallel stop
+  ---
+  duration_ms: 324.291208
+  ...
+# Subtest: detached wagons stop approach without penetration, permit departure and recouple without lost identities in curves
+ok 128 - detached wagons stop approach without penetration, permit departure and recouple without lost identities in curves
+  ---
+  duration_ms: 20.299667
+  ...
+# Subtest: full fleet, occupation, direction and HUD routes agree at 20/60/120 Hz and irregular frames
+ok 129 - full fleet, occupation, direction and HUD routes agree at 20/60/120 Hz and irregular frames
+  ---
+  duration_ms: 106.60125
+  ...
+# Subtest: all four terminal envelopes stop and reverse short and five-wagon consists with legal route history
+ok 130 - all four terminal envelopes stop and reverse short and five-wagon consists with legal route history
+  ---
+  duration_ms: 14.505583
+  ...
+# Subtest: only the detached coach body across a joint protects TO4 after the locomotive clears
+ok 131 - only the detached coach body across a joint protects TO4 after the locomotive clears
+  ---
+  duration_ms: 0.457375
+  ...
+# Subtest: two trains requesting each WX diamond are stopped before overlap, while its straight parallel routes remain independent
+ok 132 - two trains requesting each WX diamond are stopped before overlap, while its straight parallel routes remain independent
+  ---
+  duration_ms: 18.290958
+  ...
+# Subtest: adjacent-edge parked coach can overlap the insertion point despite passing the historical centre-only guard
+ok 133 - adjacent-edge parked coach can overlap the insertion point despite passing the historical centre-only guard
+  ---
+  duration_ms: 0.3315
+  ...
+# Subtest: elapsed-time cap and invalid step inputs have explicit, atomic semantics
+ok 134 - elapsed-time cap and invalid step inputs have explicit, atomic semantics
+  ---
+  duration_ms: 0.90975
+  ...
+# Subtest: growth of a frozen detached body cannot claim an old branch after a legal turnout change
+ok 135 - growth of a frozen detached body cannot claim an old branch after a legal turnout change
+  ---
+  duration_ms: 0.240584
+  ...
+# Subtest: recoupling across a joint extends the candidate centre before matching, even after old train history was pruned
+ok 136 - recoupling across a joint extends the candidate centre before matching, even after old train history was pruned
+  ---
+  duration_ms: 0.181459
+  ...
+# Subtest: a misaligned joint cannot be invented to recouple; rejected candidate leaves the real Journey unchanged
+ok 137 - a misaligned joint cannot be invented to recouple; rejected candidate leaves the real Journey unchanged
+  ---
+  duration_ms: 0.186292
+  ...
+# Subtest: stock catalog creates finite original geometry and full coupling envelopes without fixed pitch
+ok 138 - stock catalog creates finite original geometry and full coupling envelopes without fixed pitch
+  ---
+  duration_ms: 29.013917
+  ...
+# Subtest: wheel phases and rods follow signed travelled distance, freeze when stopped, and reverse exactly
+ok 139 - wheel phases and rods follow signed travelled distance, freeze when stopped, and reverse exactly
+  ---
+  duration_ms: 7.899542
+  ...
+# Subtest: coach bogies pivot along actual R249 track chords without changing canonical coordinates
+ok 140 - coach bogies pivot along actual R249 track chords without changing canonical coordinates
+  ---
+  duration_ms: 7.997917
+  ...
+# Subtest: coupling rejects distant, parallel-track and opposite-facing vehicles
+ok 141 - coupling rejects distant, parallel-track and opposite-facing vehicles
+  ---
+  duration_ms: 0.100875
+  ...
+# Subtest: all native adjacent body envelopes have a separating axis on the tight R249 curve
+ok 142 - all native adjacent body envelopes have a separating axis on the tight R249 curve
+  ---
+  duration_ms: 126.561958
+  ...
+# Subtest: lean route projections preserve 5C routing, distance and highlight; shared units receive complete encounters
+ok 143 - lean route projections preserve 5C routing, distance and highlight; shared units receive complete encounters
+  ---
+  duration_ms: 50.746167
+  ...
+# Subtest: phase 0 protects the exact railway and simulation baseline
+ok 144 - phase 0 protects the exact railway and simulation baseline
+  ---
+  duration_ms: 5.545542
+  ...
+# Subtest: five stable zones inventory the current scene and explicitly exclude tunnels
+ok 145 - five stable zones inventory the current scene and explicitly exclude tunnels
+  ---
+  duration_ms: 0.211041
+  ...
+# Subtest: candidate prop centres respect tracks, buildings, switch landmarks and existing trees
+ok 146 - candidate prop centres respect tracks, buildings, switch landmarks and existing trees
+  ---
+  duration_ms: 1330.162625
+  ...
+# Subtest: the audit reports existing conflicts, including a segment crossing a footprint
+ok 147 - the audit reports existing conflicts, including a segment crossing a footprint
+  ---
+  duration_ms: 0.352208
+  ...
+# Subtest: static instance BVH returns exactly the normal triangle intersections under transformed roots
+ok 148 - static instance BVH returns exactly the normal triangle intersections under transformed roots
+  ---
+  duration_ms: 10.783291
+  ...
+# Subtest: density prefixes, hidden parent and pick-through retain normal visibility semantics
+ok 149 - density prefixes, hidden parent and pick-through retain normal visibility semantics
+  ---
+  duration_ms: 1.722125
+  ...
+# Subtest: moving trains use current transforms; device distance bounds occlusion; raycaster far is restored
+ok 150 - moving trains use current transforms; device distance bounds occlusion; raycaster far is restored
+  ---
+  duration_ms: 1.9945
+  ...
+# Subtest: station occupies the existing site with a credible central body and two lower wings
+ok 151 - station occupies the existing site with a credible central body and two lower wings
+  ---
+  duration_ms: 58.725125
+  ...
+# Subtest: ground floor windows and entry are real openings through structural walls
+ok 152 - ground floor windows and entry are real openings through structural walls
+  ---
+  duration_ms: 31.801625
+  ...
+# Subtest: full building and roofing envelope remain outside the railway loading gauge
+ok 153 - full building and roofing envelope remain outside the railway loading gauge
+  ---
+  duration_ms: 175.942666
+  ...
+# Subtest: terracotta roof uses shared instanced tiles and no unbounded per-tile objects
+ok 154 - terracotta roof uses shared instanced tiles and no unbounded per-tile objects
+  ---
+  duration_ms: 22.423
+  ...
+# Subtest: station surface data is deterministic, opaque and valid for all material types
+ok 155 - station surface data is deterministic, opaque and valid for all material types
+  ---
+  duration_ms: 42.999084
+  ...
+# Subtest: roof curvature data drives both relief and physical roughness
+ok 156 - roof curvature data drives both relief and physical roughness
+  ---
+  duration_ms: 11.536291
+  ...
+# Subtest: texture footprint remains bounded and uses millimetres independently of geometry size
+ok 157 - texture footprint remains bounded and uses millimetres independently of geometry size
+  ---
+  duration_ms: 0.259709
+  ...
+# Subtest: shared station maps respect the texture budget and cleanup is idempotent
+ok 158 - shared station maps respect the texture budget and cleanup is idempotent
+  ---
+  duration_ms: 204.424916
+  ...
+# Subtest: crafted paving covers the existing platform with physical joints inside its footprint
+ok 159 - crafted paving covers the existing platform with physical joints inside its footprint
+  ---
+  duration_ms: 1.103667
+  ...
+# Subtest: canopy columns and furniture do not invade the train side of the platform
+ok 160 - canopy columns and furniture do not invade the train side of the platform
+  ---
+  duration_ms: 6.856
+  ...
+# Subtest: real platform mesh respects rail clearance above the platform edge
+ok 161 - real platform mesh respects rail clearance above the platform edge
+  ---
+  duration_ms: 38.526375
+  ...
+# Subtest: night lights have bounded intensity and do not require external assets
+ok 162 - night lights have bounded intensity and do not require external assets
+  ---
+  duration_ms: 10.918041
+  ...
+# Subtest: right curves have no tunnel walls, roof or camera obstruction
+ok 163 - right curves have no tunnel walls, roof or camera obstruction
+  ---
+  duration_ms: 9.362625
+  ...
+# Subtest: bridge spans an open space below deck, not a hidden solid foundation
+ok 164 - bridge spans an open space below deck, not a hidden solid foundation
+  ---
+  duration_ms: 1.559125
+  ...
+# Subtest: rail profile rests on sleepers and preserves original railhead height
+ok 165 - rail profile rests on sleepers and preserves original railhead height
+  ---
+  duration_ms: 2.907583
+  ...
+# Subtest: level bridge spans an actual lowering of the terrain without changing track data
+ok 166 - level bridge spans an actual lowering of the terrain without changing track data
+  ---
+  duration_ms: 4.941041
+  ...
+# Subtest: explicit expected port table requires every legal entrance of all eight switches in both states and traverses it bidirectionally
+ok 167 - explicit expected port table requires every legal entrance of all eight switches in both states and traverses it bidirectionally
+  ---
+  duration_ms: 1.348375
+  ...
+# Subtest: uniform fitting preserves source proportions within the N-scale envelope
+ok 168 - uniform fitting preserves source proportions within the N-scale envelope
+  ---
+  duration_ms: 0.811166
+  ...
+# Subtest: twenty vehicle replacements share template resources and release registry records
+ok 169 - twenty vehicle replacements share template resources and release registry records
+  ---
+  duration_ms: 4.687333
+  ...
+# Subtest: releasing one clone does not invalidate another and visibility restores native children
+ok 170 - releasing one clone does not invalidate another and visibility restores native children
+  ---
+  duration_ms: 0.303209
+  ...
+# Subtest: release during asynchronous loading never reattaches an obsolete model
+ok 171 - release during asynchronous loading never reattaches an obsolete model
+  ---
+  duration_ms: 0.212792
+  ...
+# Subtest: global disposal also frees templates arriving after cancellation exactly once
+ok 172 - global disposal also frees templates arriving after cancellation exactly once
+  ---
+  duration_ms: 0.229
+  ...
+# Subtest: failed loading leaves the original playable and permits a later retry
+ok 173 - failed loading leaves the original playable and permits a later retry
+  ---
+  duration_ms: 0.245333
+  ...
+# Subtest: a newer attach supersedes an older pending request without duplicating the model
+ok 174 - a newer attach supersedes an older pending request without duplicating the model
+  ---
+  duration_ms: 0.252333
+  ...
+# Subtest: management catalog reuses loaded templates and returns independent measured metadata
+ok 175 - management catalog reuses loaded templates and returns independent measured metadata
+  ---
+  duration_ms: 0.34075
+  ...
+# Subtest: three recent consoles retain slots, replace the least recent, and handle smaller fleets
+ok 176 - three recent consoles retain slots, replace the least recent, and handle smaller fleets
+  ---
+  duration_ms: 0.751333
+  ...
+# Subtest: console selection and eviction do not modify any actual train Journey or controls
+ok 177 - console selection and eviction do not modify any actual train Journey or controls
+  ---
+  duration_ms: 24.063917
+  ...
+# Subtest: minimap geometry uses every original railway point with one unmodified coordinate system
+ok 178 - minimap geometry uses every original railway point with one unmodified coordinate system
+  ---
+  duration_ms: 112.729333
+  ...
+# Subtest: independent markers follow locomotive centres through curves, crossovers and reversal
+ok 179 - independent markers follow locomotive centres through curves, crossovers and reversal
+  ---
+  duration_ms: 3.9205
+  ...
+# Subtest: sidings and runaround markers use actual locomotive position rather than the tail
+ok 180 - sidings and runaround markers use actual locomotive position rather than the tail
+  ---
+  duration_ms: 0.524334
+  ...
+# Subtest: thumbnail identity follows the actual visible model, including fallback after failed GLB loading
+ok 181 - thumbnail identity follows the actual visible model, including fallback after failed GLB loading
+  ---
+  duration_ms: 0.101042
+  ...
+# Subtest: six distinct transparent thumbnails are tied to their real model sources
+ok 182 - six distinct transparent thumbnails are tied to their real model sources
+  ---
+  duration_ms: 3.718709
+  ...
+# Subtest: management projects identities and railway length without mutating or reordering a reversed consist
+ok 183 - management projects identities and railway length without mutating or reordering a reversed consist
+  ---
+  duration_ms: 0.826166
+  ...
+# Subtest: management follows actual imported dimensions and detached identity
+ok 184 - management follows actual imported dimensions and detached identity
+  ---
+  duration_ms: 0.087833
+  ...
+# Subtest: project preview matches M1.1 real geometry for the same models without touching source data
+ok 185 - project preview matches M1.1 real geometry for the same models without touching source data
+  ---
+  duration_ms: 1.287834
+  ...
+# Subtest: all model orientations preserve coupler continuity, scale, total length and asymmetric locomotive origin
+ok 186 - all model orientations preserve coupler continuity, scale, total length and asymmetric locomotive origin
+  ---
+  duration_ms: 1.652625
+  ...
+# Subtest: empty project preview stays finite and invalid catalog or orientation fails explicitly
+ok 187 - empty project preview stays finite and invalid catalog or orientation fails explicitly
+  ---
+  duration_ms: 0.164416
+  ...
+# Subtest: normalized catalog has the BR 01 and its tender
+ok 188 - normalized catalog has the BR 01 and its tender
+  ---
+  duration_ms: 0.410916
+  ...
+# Subtest: project lifecycle is isolated, confirmation has no railway effect and cancellation restores saved version
+ok 189 - project lifecycle is isolated, confirmation has no railway effect and cancellation restores saved version
+  ---
+  duration_ms: 1.166209
+  ...
+# Subtest: same-model instances retain separate identities through reorder, orientation and removal
+ok 190 - same-model instances retain separate identities through reorder, orientation and removal
+  ---
+  duration_ms: 0.175375
+  ...
+# Subtest: sixth trailer, second locomotive, invalid model, malformed orientation and invalid moves fail atomically
+ok 191 - sixth trailer, second locomotive, invalid model, malformed orientation and invalid moves fail atomically
+  ---
+  duration_ms: 0.815667
+  ...
+# Subtest: copy preserves physical references as value snapshots and catches external changes and reset even with same locomotive
+ok 192 - copy preserves physical references as value snapshots and catches external changes and reset even with same locomotive
+  ---
+  duration_ms: 0.385417
+  ...
+# Subtest: conservative capabilities never grant a whole-project or spatial coupling permission
+ok 193 - conservative capabilities never grant a whole-project or spatial coupling permission
+  ---
+  duration_ms: 0.128583
+  ...
+# Subtest: draft lifecycle rejects implicit replacement and copy rejects unknown physical models without partial draft
+ok 194 - draft lifecycle rejects implicit replacement and copy rejects unknown physical models without partial draft
+  ---
+  duration_ms: 0.147625
+  ...
+# Subtest: linking an independent design compares model, order and orientation without assigning a physical identity
+ok 195 - linking an independent design compares model, order and orientation without assigning a physical identity
+  ---
+  duration_ms: 0.102458
+  ...
+# Subtest: retired identities stay visible and incompatible without changing the saved composition
+ok 196 - retired identities stay visible and incompatible without changing the saved composition
+  ---
+  duration_ms: 0.333917
+  ...
+# Subtest: side images share a physical scale and preserve original asymmetrical origins
+ok 197 - side images share a physical scale and preserve original asymmetrical origins
+  ---
+  duration_ms: 5.735209
+  ...
+# Subtest: native, imported and mixed compositions meet at real couplers with common image scaling
+ok 198 - native, imported and mixed compositions meet at real couplers with common image scaling
+  ---
+  duration_ms: 1.370791
+  ...
+# Subtest: travel reversal and world yaw never reorder or flip the straightened side view
+ok 199 - travel reversal and world yaw never reorder or flip the straightened side view
+  ---
+  duration_ms: 0.167375
+  ...
+# Subtest: detach, recouple and long consists derive fresh positions from the same identities
+ok 200 - detach, recouple and long consists derive fresh positions from the same identities
+  ---
+  duration_ms: 0.514916
+  ...
+# Subtest: unavailable side assets stay explicit without guessing a different model or orientation
+ok 201 - unavailable side assets stay explicit without guessing a different model or orientation
+  ---
+  duration_ms: 0.168417
+  ...
+# Subtest: Y-IN/false: arrows match physical port oracle and both travel directions
+ok 202 - Y-IN/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 6.09075
+  ...
+# Subtest: Y-IN/true: arrows match physical port oracle and both travel directions
+ok 203 - Y-IN/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 5.56425
+  ...
+# Subtest: Y-R1/false: arrows match physical port oracle and both travel directions
+ok 204 - Y-R1/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 5.06975
+  ...
+# Subtest: Y-R1/true: arrows match physical port oracle and both travel directions
+ok 205 - Y-R1/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.769167
+  ...
+# Subtest: Y-R2/false: arrows match physical port oracle and both travel directions
+ok 206 - Y-R2/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.392375
+  ...
+# Subtest: Y-R2/true: arrows match physical port oracle and both travel directions
+ok 207 - Y-R2/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 5.179458
+  ...
+# Subtest: Y-3/false: arrows match physical port oracle and both travel directions
+ok 208 - Y-3/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.314042
+  ...
+# Subtest: Y-3/true: arrows match physical port oracle and both travel directions
+ok 209 - Y-3/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.589583
+  ...
+# Subtest: Y-4/false: arrows match physical port oracle and both travel directions
+ok 210 - Y-4/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.588958
+  ...
+# Subtest: Y-4/true: arrows match physical port oracle and both travel directions
+ok 211 - Y-4/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 5.3095
+  ...
+# Subtest: Y-2/false: arrows match physical port oracle and both travel directions
+ok 212 - Y-2/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.387791
+  ...
+# Subtest: Y-2/true: arrows match physical port oracle and both travel directions
+ok 213 - Y-2/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.654167
+  ...
+# Subtest: WX-A/false: arrows match physical port oracle and both travel directions
+ok 214 - WX-A/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.570459
+  ...
+# Subtest: WX-A/true: arrows match physical port oracle and both travel directions
+ok 215 - WX-A/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.98725
+  ...
+# Subtest: WX-B/false: arrows match physical port oracle and both travel directions
+ok 216 - WX-B/false: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 4.352125
+  ...
+# Subtest: WX-B/true: arrows match physical port oracle and both travel directions
+ok 217 - WX-B/true: arrows match physical port oracle and both travel directions
+  ---
+  duration_ms: 5.36775
+  ...
+# Subtest: unknown selection/network entry suppresses routes; blocked branch retains only actual selected paths; conflicting arrivals use bidirectional heads
+ok 218 - unknown selection/network entry suppresses routes; blocked branch retains only actual selected paths; conflicting arrivals use bidirectional heads
+  ---
+  duration_ms: 0.490833
+  ...
+# Subtest: read-only approach observes actual velocity and last wagon for reverse, independent of commanded direction
+ok 219 - read-only approach observes actual velocity and last wagon for reverse, independent of commanded direction
+  ---
+  duration_ms: 18.210166
+  ...
+# Subtest: cached renderer animates state change, keeps refused/no-change idle, reduced motion settles, and releases every resource once
+ok 220 - cached renderer animates state change, keeps refused/no-change idle, reduced motion settles, and releases every resource once
+  ---
+  duration_ms: 2.706333
+  ...
+# Subtest: both arrowhead bisectors follow the canonical tangent on all twenty physical paths
+ok 221 - both arrowhead bisectors follow the canonical tangent on all twenty physical paths
+  ---
+  duration_ms: 1.741667
+  ...
+# Subtest: panel and device apply the historical state/reconciliation transition for all eight controls and both positions
+ok 222 - panel and device apply the historical state/reconciliation transition for all eight controls and both positions
+  ---
+  duration_ms: 48.310708
+  ...
+# Subtest: every safety rejection is identical on both surfaces and leaves state and Journey intact
+ok 223 - every safety rejection is identical on both surfaces and leaves state and Journey intact
+  ---
+  duration_ms: 36.513584
+  ...
+# Subtest: invalid IDs, origins and non-boolean state are rejected before asking safety or reconciling
+ok 224 - invalid IDs, origins and non-boolean state are rejected before asking safety or reconciling
+  ---
+  duration_ms: 0.901584
+  ...
+# Subtest: fresh engine guards block occupied, detached and approaching vehicles on either command surface
+ok 225 - fresh engine guards block occupied, detached and approaching vehicles on either command surface
+  ---
+  duration_ms: 3.159417
+  ...
+# Subtest: successive requests recheck the guard rather than reusing an unlocked snapshot
+ok 226 - successive requests recheck the guard rather than reusing an unlocked snapshot
+  ---
+  duration_ms: 5.683
+  ...
+# Subtest: Y-IN: overlay references every canonical device path without mutating graph or materials
+ok 227 - Y-IN: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 19.167583
+  ...
+# Subtest: Y-R1: overlay references every canonical device path without mutating graph or materials
+ok 228 - Y-R1: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 8.350584
+  ...
+# Subtest: Y-R2: overlay references every canonical device path without mutating graph or materials
+ok 229 - Y-R2: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 7.169042
+  ...
+# Subtest: Y-3: overlay references every canonical device path without mutating graph or materials
+ok 230 - Y-3: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 7.404584
+  ...
+# Subtest: Y-4: overlay references every canonical device path without mutating graph or materials
+ok 231 - Y-4: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 10.153167
+  ...
+# Subtest: Y-2: overlay references every canonical device path without mutating graph or materials
+ok 232 - Y-2: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 9.316292
+  ...
+# Subtest: WX-A: overlay references every canonical device path without mutating graph or materials
+ok 233 - WX-A: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 32.975125
+  ...
+# Subtest: WX-B: overlay references every canonical device path without mutating graph or materials
+ok 234 - WX-B: overlay references every canonical device path without mutating graph or materials
+  ---
+  duration_ms: 28.102083
+  ...
+# Subtest: smooth 160 ms entry/exit and 1400 ms periodic pulse stay bounded; a different device never cross-fades
+ok 235 - smooth 160 ms entry/exit and 1400 ms periodic pulse stay bounded; a different device never cross-fades
+  ---
+  duration_ms: 28.643084
+  ...
+# Subtest: re-entry into the same fading device preserves opacity; reduced-motion stays static after fade
+ok 236 - re-entry into the same fading device preserves opacity; reduced-motion stays static after fade
+  ---
+  duration_ms: 25.752084
+  ...
+# Subtest: A/B share all geometry and one material; no lights, shadows, depth bypass, or picking interception
+ok 237 - A/B share all geometry and one material; no lights, shadows, depth bypass, or picking interception
+  ---
+  duration_ms: 25.541042
+  ...
+# Subtest: numeric inputs, IDs, variant and preferences reject invalid values; invalid construction leaves the scene untouched
+ok 238 - numeric inputs, IDs, variant and preferences reject invalid values; invalid construction leaves the scene untouched
+  ---
+  duration_ms: 25.6675
+  ...
+# Subtest: every CPU geometry and the single GPU material are disposed exactly once; update after disposal is inert
+ok 239 - every CPU geometry and the single GPU material are disposed exactly once; update after disposal is inert
+  ---
+  duration_ms: 27.560416
+  ...
+# Subtest: all eight identities synchronize with deterministic focus/hover priority and never own route state
+ok 240 - all eight identities synchronize with deterministic focus/hover priority and never own route state
+  ---
+  duration_ms: 0.505334
+  ...
+# Subtest: mouse, pen and touch intentional single taps are accepted; a release without press is inert
+ok 241 - mouse, pen and touch intentional single taps are accepted; a release without press is inert
+  ---
+  duration_ms: 0.191583
+  ...
+# Subtest: out-and-back drag, swipe, multitouch, cancellation, blur and nonfinite/unmatched inputs cannot actuate
+ok 242 - out-and-back drag, swipe, multitouch, cancellation, blur and nonfinite/unmatched inputs cannot actuate
+  ---
+  duration_ms: 0.201709
+  ...
+# Subtest: one hundred mount/dispose cycles leave no listener, RAF, cursor, identity or event-response residue
+ok 243 - one hundred mount/dispose cycles leave no listener, RAF, cursor, identity or event-response residue
+  ---
+  duration_ms: 8.948125
+  ...
+# Subtest: a released pending capture cannot click; only confirmed captures can actuate, and capture loss aborts them
+ok 244 - a released pending capture cannot click; only confirmed captures can actuate, and capture loss aborts them
+  ---
+  duration_ms: 1.007375
+  ...
+# Subtest: optional brief touch identity expires and its timer is cancelled on teardown; invalid duration adds no listeners
+ok 245 - optional brief touch identity expires and its timer is cancelled on teardown; invalid duration adds no listeners
+  ---
+  duration_ms: 1.068875
+  ...
+# Subtest: Y-IN: conformal hit geometry covers every real branch, independently of selected state
+ok 246 - Y-IN: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 15.096417
+  ...
+# Subtest: Y-R1: conformal hit geometry covers every real branch, independently of selected state
+ok 247 - Y-R1: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 5.965416
+  ...
+# Subtest: Y-R2: conformal hit geometry covers every real branch, independently of selected state
+ok 248 - Y-R2: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 5.473375
+  ...
+# Subtest: Y-3: conformal hit geometry covers every real branch, independently of selected state
+ok 249 - Y-3: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 5.945291
+  ...
+# Subtest: Y-4: conformal hit geometry covers every real branch, independently of selected state
+ok 250 - Y-4: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 5.618959
+  ...
+# Subtest: Y-2: conformal hit geometry covers every real branch, independently of selected state
+ok 251 - Y-2: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 5.187208
+  ...
+# Subtest: WX-A: conformal hit geometry covers every real branch, independently of selected state
+ok 252 - WX-A: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 5.505917
+  ...
+# Subtest: WX-B: conformal hit geometry covers every real branch, independently of selected state
+ok 253 - WX-B: conformal hit geometry covers every real branch, independently of selected state
+  ---
+  duration_ms: 5.542125
+  ...
+# Subtest: adjacent-device overlap resolves deterministically regardless of mesh order; plain track is not a turnout
+ok 254 - adjacent-device overlap resolves deterministically regardless of mesh order; plain track is not a turnout
+  ---
+  duration_ms: 1.542208
+  ...
+# Subtest: visible scenery and cars occlude the device, locomotives retain selection, invisible helpers do not occlude
+ok 255 - visible scenery and cars occlude the device, locomotives retain selection, invisible helpers do not occlude
+  ---
+  duration_ms: 2.284416
+  ...
+# Subtest: picking disposal releases exactly eight geometries and one shared material once, and makes queries inert
+ok 256 - picking disposal releases exactly eight geometries and one shared material once, and makes queries inert
+  ---
+  duration_ms: 0.792834
+  ...
+# Subtest: Y-IN: both states, every entrance, exact canonical path and reverse Journey
+ok 257 - Y-IN: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 2.928666
+  ...
+# Subtest: Y-R1: both states, every entrance, exact canonical path and reverse Journey
+ok 258 - Y-R1: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 0.339708
+  ...
+# Subtest: Y-R2: both states, every entrance, exact canonical path and reverse Journey
+ok 259 - Y-R2: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 0.452125
+  ...
+# Subtest: Y-3: both states, every entrance, exact canonical path and reverse Journey
+ok 260 - Y-3: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 0.391416
+  ...
+# Subtest: Y-4: both states, every entrance, exact canonical path and reverse Journey
+ok 261 - Y-4: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 0.280541
+  ...
+# Subtest: Y-2: both states, every entrance, exact canonical path and reverse Journey
+ok 262 - Y-2: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 0.320292
+  ...
+# Subtest: WX-A: both states, every entrance, exact canonical path and reverse Journey
+ok 263 - WX-A: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 1.256416
+  ...
+# Subtest: WX-B: both states, every entrance, exact canonical path and reverse Journey
+ok 264 - WX-B: both states, every entrance, exact canonical path and reverse Journey
+  ---
+  duration_ms: 1.20225
+  ...
+# Subtest: actual-network approaches match router over all 256 eight-controller configurations, including closed neighbours
+ok 265 - actual-network approaches match router over all 256 eight-controller configurations, including closed neighbours
+  ---
+  duration_ms: 11.236542
+  ...
+# Subtest: unknown/nonfinite IDs, state, ports and unresolved network entries never invent an active path
+ok 266 - unknown/nonfinite IDs, state, ports and unresolved network entries never invent an active path
+  ---
+  duration_ms: 0.591083
+  ...
+# Subtest: immutable views cannot mutate canonical paths, state, Journey or subsequent reads; static paths are reused
+ok 267 - immutable views cannot mutate canonical paths, state, Journey or subsequent reads; static paths are reused
+  ---
+  duration_ms: 12.881375
+  ...
+# Subtest: route selection, operation lock and engine hazard observations have independent semantics
+ok 268 - route selection, operation lock and engine hazard observations have independent semantics
+  ---
+  duration_ms: 0.115584
+  ...
+# Subtest: optimized V06 inventory is pinned; all derivatives and their untouched originals match their hashes
+ok 269 - optimized V06 inventory is pinned; all derivatives and their untouched originals match their hashes
+  ---
+  duration_ms: 315.037
+  ...
+# Subtest: V06 legible route bands show both real WX paths and each simple selected route; UNKNOWN hides selection
+ok 270 - V06 legible route bands show both real WX paths and each simple selected route; UNKNOWN hides selection
+  ---
+  duration_ms: 28.535916
+  ...
+# Subtest: browser selection defaults to V06; explicit Legacy remains available; unknown profiles fail closed; sessions never share networks
+ok 271 - browser selection defaults to V06; explicit Legacy remains available; unknown profiles fail closed; sessions never share networks
+  ---
+  duration_ms: 7.876666
+  ...
+# Subtest: pinned browser admission rejects HTTP failure, truncated bytes and a tampered R1A artifact
+ok 272 - pinned browser admission rejects HTTP failure, truncated bytes and a tampered R1A artifact
+  ---
+  duration_ms: 3.231208
+  ...
+# Subtest: all seven V06 devices own picking, focus, glow and selected route arrows; Legacy-only IDs are rejected
+ok 273 - all seven V06 devices own picking, focus, glow and selected route arrows; Legacy-only IDs are rejected
+  ---
+  duration_ms: 229.387542
+  ...
+# Subtest: full native initial fleet and fourth locomotive admit only complete visible nonoverlapping consists; failure preserves Journey
+ok 274 - full native initial fleet and fourth locomotive admit only complete visible nonoverlapping consists; failure preserves Journey
+  ---
+  duration_ms: 123.32175
+  ...
+# Subtest: V06 running surfaces have 9mm inner gauge and 8.4mm rail top; source axes stay immutable; N16 has no invented buffer
+ok 275 - V06 running surfaces have 9mm inner gauge and 8.4mm rail top; source axes stay immutable; N16 has no invented buffer
+  ---
+  duration_ms: 757.838917
+  ...
+# Subtest: R1A independent admission, exact geometry, provenance, nodes and 154 truth rows
+ok 276 - R1A independent admission, exact geometry, provenance, nodes and 154 truth rows
+  ---
+  duration_ms: 14.673458
+  ...
+# Subtest: R1A artifact checksum is enforced separately from semantic validation
+ok 277 - R1A artifact checksum is enforced separately from semantic validation
+  ---
+  duration_ms: 12.187291
+  ...
+# Subtest: R1A builder reproduces bytes in a separate output and cannot overwrite legacy by default
+ok 278 - R1A builder reproduces bytes in a separate output and cannot overwrite legacy by default
+  ---
+  duration_ms: 69.205583
+  ...
+# Subtest: R1A factory: explicit legacy fallback, default legacy, independent graph instances and no mixed IDs
+ok 279 - R1A factory: explicit legacy fallback, default legacy, independent graph instances and no mixed IDs
+  ---
+  duration_ms: 9.120584
+  ...
+# Subtest: R1A actual router against frozen WX 64 ordered cases
+ok 280 - R1A actual router against frozen WX 64 ordered cases
+  ---
+  duration_ms: 0.544667
+  ...
+# Subtest: R1A actual router against frozen simple 90 ordered cases
+ok 281 - R1A actual router against frozen simple 90 ordered cases
+  ---
+  duration_ms: 0.231875
+  ...
+# Subtest: R1A all 128 configurations: 20224 arrivals, 17920 active, actual router agrees with external topology oracle
+ok 282 - R1A all 128 configurations: 20224 arrivals, 17920 active, actual router agrees with external topology oracle
+  ---
+  duration_ms: 13.363625
+  ...
+# Subtest: R1A rings A/B/C, terminal branches and triangle legs in both directions; forbidden direct N07 remains blocked
+ok 283 - R1A rings A/B/C, terminal branches and triangle legs in both directions; forbidden direct N07 remains blocked
+  ---
+  duration_ms: 0.971875
+  ...
+# Subtest: R1A diamonds have no node and all seven units retain complete protected internal paths
+ok 284 - R1A diamonds have no node and all seven units retain complete protected internal paths
+  ---
+  duration_ms: 0.464875
+  ...
+# Subtest: R1A existing guard rejects unknown controller state on every unit without changing routing or guard
+ok 285 - R1A existing guard rejects unknown controller state on every unit without changing routing or guard
+  ---
+  duration_ms: 1.312375
+  ...
+# Subtest: R1A negative: missing hidden piece
+ok 286 - R1A negative: missing hidden piece
+  ---
+  duration_ms: 2.374917
+  ...
+# Subtest: R1A negative: duplicate edge
+ok 287 - R1A negative: duplicate edge
+  ---
+  duration_ms: 1.422875
+  ...
+# Subtest: R1A negative: unknown legacy edge
+ok 288 - R1A negative: unknown legacy edge
+  ---
+  duration_ms: 1.38425
+  ...
+# Subtest: R1A negative: mixed legacy node
+ok 289 - R1A negative: mixed legacy node
+  ---
+  duration_ms: 1.361083
+  ...
+# Subtest: R1A negative: fake diamond
+ok 290 - R1A negative: fake diamond
+  ---
+  duration_ms: 1.267375
+  ...
+# Subtest: R1A negative: broken G1
+ok 291 - R1A negative: broken G1
+  ---
+  duration_ms: 6.2155
+  ...
+# Subtest: R1A negative: broken G2
+ok 292 - R1A negative: broken G2
+  ---
+  duration_ms: 4.413958
+  ...
+# Subtest: R1A negative: broken G3
+ok 293 - R1A negative: broken G3
+  ---
+  duration_ms: 4.159208
+  ...
+# Subtest: R1A negative: interior vertex moved
+ok 294 - R1A negative: interior vertex moved
+  ---
+  duration_ms: 5.469917
+  ...
+# Subtest: R1A negative: nonfinite coordinate
+ok 295 - R1A negative: nonfinite coordinate
+  ---
+  duration_ms: 1.498708
+  ...
+# Subtest: R1A negative: zero length segment
+ok 296 - R1A negative: zero length segment
+  ---
+  duration_ms: 1.489583
+  ...
+# Subtest: R1A negative: length corruption
+ok 297 - R1A negative: length corruption
+  ---
+  duration_ms: 1.604417
+  ...
+# Subtest: R1A negative: hidden out of range
+ok 298 - R1A negative: hidden out of range
+  ---
+  duration_ms: 2.479375
+  ...
+# Subtest: R1A negative: source hidden lost
+ok 299 - R1A negative: source hidden lost
+  ---
+  duration_ms: 2.597959
+  ...
+# Subtest: R1A negative: wrong WX state
+ok 300 - R1A negative: wrong WX state
+  ---
+  duration_ms: 2.476
+  ...
+# Subtest: R1A negative: nonboolean state
+ok 301 - R1A negative: nonboolean state
+  ---
+  duration_ms: 1.687458
+  ...
+# Subtest: R1A negative: wrong simple state
+ok 302 - R1A negative: wrong simple state
+  ---
+  duration_ms: 2.5015
+  ...
+# Subtest: R1A negative: split unit identity
+ok 303 - R1A negative: split unit identity
+  ---
+  duration_ms: 1.675125
+  ...
+# Subtest: R1A negative: missing control path
+ok 304 - R1A negative: missing control path
+  ---
+  duration_ms: 4.094417
+  ...
+# Subtest: R1A negative: wrong port
+ok 305 - R1A negative: wrong port
+  ---
+  duration_ms: 3.503875
+  ...
+# Subtest: R1A negative: invented default
+ok 306 - R1A negative: invented default
+  ---
+  duration_ms: 6.7025
+  ...
+# Subtest: R1A negative: wrong terminal
+ok 307 - R1A negative: wrong terminal
+  ---
+  duration_ms: 3.670042
+  ...
+# Subtest: R1A negative: invented stopping anchor
+ok 308 - R1A negative: invented stopping anchor
+  ---
+  duration_ms: 6.096917
+  ...
+# Subtest: R1A negative: open ring
+ok 309 - R1A negative: open ring
+  ---
+  duration_ms: 4.8935
+  ...
+# Subtest: R1A negative: wrong ring direction
+ok 310 - R1A negative: wrong ring direction
+  ---
+  duration_ms: 3.802375
+  ...
+# Subtest: R1A negative: triangle direct admission
+ok 311 - R1A negative: triangle direct admission
+  ---
+  duration_ms: 7.356667
+  ...
+# Subtest: R1A negative: triangle maneuver enabled
+ok 312 - R1A negative: triangle maneuver enabled
+  ---
+  duration_ms: 3.976209
+  ...
+# Subtest: R1A negative: wrong itinerary state
+ok 313 - R1A negative: wrong itinerary state
+  ---
+  duration_ms: 4.816541
+  ...
+# Subtest: R1A negative: wrong source hash
+ok 314 - R1A negative: wrong source hash
+  ---
+  duration_ms: 1.421042
+  ...
+# Subtest: R1A negative: wrong baseline
+ok 315 - R1A negative: wrong baseline
+  ---
+  duration_ms: 1.345708
+  ...
+# Subtest: R1A negative: false certification
+ok 316 - R1A negative: false certification
+  ---
+  duration_ms: 1.310292
+  ...
+# Subtest: R1A negative: false circulation claim
+ok 317 - R1A negative: false circulation claim
+  ---
+  duration_ms: 1.998958
+  ...
+# Subtest: R1A negative: unknown schema
+ok 318 - R1A negative: unknown schema
+  ---
+  duration_ms: 1.369083
+  ...
+# Subtest: R1A negative: implicit legacy reference
+ok 319 - R1A negative: implicit legacy reference
+  ---
+  duration_ms: 1.388083
+  ...
+# Subtest: R1B legacy: registry identity, source order, ports, boolean states and immutable unit paths
+ok 320 - R1B legacy: registry identity, source order, ports, boolean states and immutable unit paths
+  ---
+  duration_ms: 2.630083
+  ...
+# Subtest: R1B legacy: real network entrances for every global configuration and both directions
+ok 321 - R1B legacy: real network entrances for every global configuration and both directions
+  ---
+  duration_ms: 14.227208
+  ...
+# Subtest: R1B legacy/Y-IN: command parity, both states and surfaces, reconciliation after permission only
+ok 322 - R1B legacy/Y-IN: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 6.432834
+  ...
+# Subtest: R1B legacy/Y-R1: command parity, both states and surfaces, reconciliation after permission only
+ok 323 - R1B legacy/Y-R1: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 5.415875
+  ...
+# Subtest: R1B legacy/Y-R2: command parity, both states and surfaces, reconciliation after permission only
+ok 324 - R1B legacy/Y-R2: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 5.361458
+  ...
+# Subtest: R1B legacy/Y-3: command parity, both states and surfaces, reconciliation after permission only
+ok 325 - R1B legacy/Y-3: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 3.035625
+  ...
+# Subtest: R1B legacy/Y-4: command parity, both states and surfaces, reconciliation after permission only
+ok 326 - R1B legacy/Y-4: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 4.562041
+  ...
+# Subtest: R1B legacy/Y-2: command parity, both states and surfaces, reconciliation after permission only
+ok 327 - R1B legacy/Y-2: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 5.225667
+  ...
+# Subtest: R1B legacy/WX-A: command parity, both states and surfaces, reconciliation after permission only
+ok 328 - R1B legacy/WX-A: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 2.944041
+  ...
+# Subtest: R1B legacy/WX-B: command parity, both states and surfaces, reconciliation after permission only
+ok 329 - R1B legacy/WX-B: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 5.101917
+  ...
+# Subtest: R1B legacy: invalid IDs/origins, nonboolean state and malformed safety fail closed without reconciliation
+ok 330 - R1B legacy: invalid IDs/origins, nonboolean state and malformed safety fail closed without reconciliation
+  ---
+  duration_ms: 2.244167
+  ...
+# Subtest: R1B legacy: every internal arc, including inactive WX diagonals, locks the entire unit
+ok 331 - R1B legacy: every internal arc, including inactive WX diagonals, locks the entire unit
+  ---
+  duration_ms: 20.116958
+  ...
+# Subtest: R1B legacy: every port and actual neighbour blocks approach on both surfaces using the existing guard
+ok 332 - R1B legacy: every port and actual neighbour blocks approach on both surfaces using the existing guard
+  ---
+  duration_ms: 10.348833
+  ...
+# Subtest: R1B legacy: consecutive cross-surface commands read fresh engine occupancy and approach
+ok 333 - R1B legacy: consecutive cross-surface commands read fresh engine occupancy and approach
+  ---
+  duration_ms: 4.365208
+  ...
+# Subtest: R1B legacy: UNKNOWN raw incoming/target states, ambiguous results and invalid entry contracts stay UNKNOWN
+ok 334 - R1B legacy: UNKNOWN raw incoming/target states, ambiguous results and invalid entry contracts stay UNKNOWN
+  ---
+  duration_ms: 1.2645
+  ...
+# Subtest: R1B legacy: actual uncertain approach snapshot and safety callback failure never authorize a command
+ok 335 - R1B legacy: actual uncertain approach snapshot and safety callback failure never authorize a command
+  ---
+  duration_ms: 0.552083
+  ...
+# Subtest: R1B V06-R1A: registry identity, source order, ports, boolean states and immutable unit paths
+ok 336 - R1B V06-R1A: registry identity, source order, ports, boolean states and immutable unit paths
+  ---
+  duration_ms: 0.6625
+  ...
+# Subtest: R1B V06-R1A: real network entrances for every global configuration and both directions
+ok 337 - R1B V06-R1A: real network entrances for every global configuration and both directions
+  ---
+  duration_ms: 10.143375
+  ...
+# Subtest: R1B V06-R1A/V06-C07: command parity, both states and surfaces, reconciliation after permission only
+ok 338 - R1B V06-R1A/V06-C07: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 2.989042
+  ...
+# Subtest: R1B V06-R1A/V06-C12: command parity, both states and surfaces, reconciliation after permission only
+ok 339 - R1B V06-R1A/V06-C12: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 6.718375
+  ...
+# Subtest: R1B V06-R1A/V06-C13: command parity, both states and surfaces, reconciliation after permission only
+ok 340 - R1B V06-R1A/V06-C13: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 8.43775
+  ...
+# Subtest: R1B V06-R1A/V06-N07: command parity, both states and surfaces, reconciliation after permission only
+ok 341 - R1B V06-R1A/V06-N07: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 5.467417
+  ...
+# Subtest: R1B V06-R1A/V06-N14: command parity, both states and surfaces, reconciliation after permission only
+ok 342 - R1B V06-R1A/V06-N14: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 2.433917
+  ...
+# Subtest: R1B V06-R1A/WX-A: command parity, both states and surfaces, reconciliation after permission only
+ok 343 - R1B V06-R1A/WX-A: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 9.220083
+  ...
+# Subtest: R1B V06-R1A/WX-B: command parity, both states and surfaces, reconciliation after permission only
+ok 344 - R1B V06-R1A/WX-B: command parity, both states and surfaces, reconciliation after permission only
+  ---
+  duration_ms: 2.315417
+  ...
+# Subtest: R1B V06-R1A: invalid IDs/origins, nonboolean state and malformed safety fail closed without reconciliation
+ok 345 - R1B V06-R1A: invalid IDs/origins, nonboolean state and malformed safety fail closed without reconciliation
+  ---
+  duration_ms: 1.75225
+  ...
+# Subtest: R1B V06-R1A: every internal arc, including inactive WX diagonals, locks the entire unit
+ok 346 - R1B V06-R1A: every internal arc, including inactive WX diagonals, locks the entire unit
+  ---
+  duration_ms: 19.305833
+  ...
+# Subtest: R1B V06-R1A: every port and actual neighbour blocks approach on both surfaces using the existing guard
+ok 347 - R1B V06-R1A: every port and actual neighbour blocks approach on both surfaces using the existing guard
+  ---
+  duration_ms: 14.376916
+  ...
+# Subtest: R1B V06-R1A: consecutive cross-surface commands read fresh engine occupancy and approach
+ok 348 - R1B V06-R1A: consecutive cross-surface commands read fresh engine occupancy and approach
+  ---
+  duration_ms: 5.332292
+  ...
+# Subtest: R1B V06-R1A: UNKNOWN raw incoming/target states, ambiguous results and invalid entry contracts stay UNKNOWN
+ok 349 - R1B V06-R1A: UNKNOWN raw incoming/target states, ambiguous results and invalid entry contracts stay UNKNOWN
+  ---
+  duration_ms: 0.800084
+  ...
+# Subtest: R1B V06-R1A: actual uncertain approach snapshot and safety callback failure never authorize a command
+ok 350 - R1B V06-R1A: actual uncertain approach snapshot and safety callback failure never authorize a command
+  ---
+  duration_ms: 0.569
+  ...
+# Subtest: R1B V06 model versus independent frozen WX 64 truth table
+ok 351 - R1B V06 model versus independent frozen WX 64 truth table
+  ---
+  duration_ms: 3.35475
+  ...
+# Subtest: R1B V06 model versus independent frozen simple 90 truth table
+ok 352 - R1B V06 model versus independent frozen simple 90 truth table
+  ---
+  duration_ms: 0.754708
+  ...
+# Subtest: R1B C12/C13 adjacent ports: both incoming alternatives, closed neighbour and unknown neighbour remain distinct
+ok 353 - R1B C12/C13 adjacent ports: both incoming alternatives, closed neighbour and unknown neighbour remain distinct
+  ---
+  duration_ms: 0.655792
+  ...
+# Subtest: R1B V06 actual Journey traverses every permitted unit path and reverse, including both adjacent incoming alternatives
+ok 354 - R1B V06 actual Journey traverses every permitted unit path and reverse, including both adjacent incoming alternatives
+  ---
+  duration_ms: 1.035708
+  ...
+# Subtest: R1B registries reject incomplete, duplicate, mixed, nonboolean and broken-unit configuration
+ok 355 - R1B registries reject incomplete, duplicate, mixed, nonboolean and broken-unit configuration
+  ---
+  duration_ms: 23.045208
+  ...
+# Subtest: R1B commands reject profile/instance mixing even for shared WX IDs, and revalidate mutable specs on each request
+ok 356 - R1B commands reject profile/instance mixing even for shared WX IDs, and revalidate mutable specs on each request
+  ---
+  duration_ms: 3.842958
+  ...
+# Subtest: R1B reset/profile isolation: independent caches, callbacks, state and geometry across alternating new instances
+ok 357 - R1B reset/profile isolation: independent caches, callbacks, state and geometry across alternating new instances
+  ---
+  duration_ms: 2.28975
+  ...
+# Subtest: R1C explicit selection, invalid artifact and mixed inputs never silently fall back
+ok 358 - R1C explicit selection, invalid artifact and mixed inputs never silently fall back
+  ---
+  duration_ms: 13.174667
+  ...
+# Subtest: R1C legacy: coherent identity, factory, immutable topology and exact controllers
+ok 359 - R1C legacy: coherent identity, factory, immutable topology and exact controllers
+  ---
+  duration_ms: 18.925209
+  ...
+# Subtest: R1C legacy: configuration is complete, strict boolean and atomic; no runtime admission
+ok 360 - R1C legacy: configuration is complete, strict boolean and atomic; no runtime admission
+  ---
+  duration_ms: 5.27075
+  ...
+# Subtest: R1C legacy: scoped router and preview match existing algorithms for known states
+ok 361 - R1C legacy: scoped router and preview match existing algorithms for known states
+  ---
+  duration_ms: 5.414834
+  ...
+# Subtest: R1C legacy: protected command re-reads occupancy and reservations across surfaces
+ok 362 - R1C legacy: protected command re-reads occupancy and reservations across surfaces
+  ---
+  duration_ms: 3.911542
+  ...
+# Subtest: R1C legacy: parked vehicle occupancy locks the complete WX and is destroyed at reset
+ok 363 - R1C legacy: parked vehicle occupancy locks the complete WX and is destroyed at reset
+  ---
+  duration_ms: 8.085125
+  ...
+# Subtest: R1C legacy: guard delegates to existing braking and never moves Journey
+ok 364 - R1C legacy: guard delegates to existing braking and never moves Journey
+  ---
+  duration_ms: 9.910333
+  ...
+# Subtest: R1C legacy: each loop has a measurable static candidate, geometry and full consist fit
+ok 365 - R1C legacy: each loop has a measurable static candidate, geometry and full consist fit
+  ---
+  duration_ms: 4.000375
+  ...
+# Subtest: R1C legacy: missing dimensions, long consists, unspecified and operational spawns fail closed
+ok 366 - R1C legacy: missing dimensions, long consists, unspecified and operational spawns fail closed
+  ---
+  duration_ms: 3.261958
+  ...
+# Subtest: R1C legacy: repeated spawn and reserved candidate are refused without mutating fleet
+ok 367 - R1C legacy: repeated spawn and reserved candidate are refused without mutating fleet
+  ---
+  duration_ms: 3.055416
+  ...
+# Subtest: R1C legacy: controller model caches, callback and diagnostic data have session ownership
+ok 368 - R1C legacy: controller model caches, callback and diagnostic data have session ownership
+  ---
+  duration_ms: 8.099375
+  ...
+# Subtest: R1C v06: coherent identity, factory, immutable topology and exact controllers
+ok 369 - R1C v06: coherent identity, factory, immutable topology and exact controllers
+  ---
+  duration_ms: 37.122959
+  ...
+# Subtest: R1C v06: configuration is complete, strict boolean and atomic; no runtime admission
+ok 370 - R1C v06: configuration is complete, strict boolean and atomic; no runtime admission
+  ---
+  duration_ms: 18.611959
+  ...
+# Subtest: R1C v06: scoped router and preview match existing algorithms for known states
+ok 371 - R1C v06: scoped router and preview match existing algorithms for known states
+  ---
+  duration_ms: 16.58925
+  ...
+# Subtest: R1C v06: protected command re-reads occupancy and reservations across surfaces
+ok 372 - R1C v06: protected command re-reads occupancy and reservations across surfaces
+  ---
+  duration_ms: 14.102292
+  ...
+# Subtest: R1C v06: parked vehicle occupancy locks the complete WX and is destroyed at reset
+ok 373 - R1C v06: parked vehicle occupancy locks the complete WX and is destroyed at reset
+  ---
+  duration_ms: 36.304083
+  ...
+# Subtest: R1C v06: guard delegates to existing braking and never moves Journey
+ok 374 - R1C v06: guard delegates to existing braking and never moves Journey
+  ---
+  duration_ms: 15.088625
+  ...
+# Subtest: R1C v06: each loop has a measurable static candidate, geometry and full consist fit
+ok 375 - R1C v06: each loop has a measurable static candidate, geometry and full consist fit
+  ---
+  duration_ms: 16.115333
+  ...
+# Subtest: R1C v06: missing dimensions, long consists, unspecified and operational spawns fail closed
+ok 376 - R1C v06: missing dimensions, long consists, unspecified and operational spawns fail closed
+  ---
+  duration_ms: 14.670167
+  ...
+# Subtest: R1C v06: repeated spawn and reserved candidate are refused without mutating fleet
+ok 377 - R1C v06: repeated spawn and reserved candidate are refused without mutating fleet
+  ---
+  duration_ms: 16.197791
+  ...
+# Subtest: R1C v06: controller model caches, callback and diagnostic data have session ownership
+ok 378 - R1C v06: controller model caches, callback and diagnostic data have session ownership
+  ---
+  duration_ms: 31.275375
+  ...
+# Subtest: R1C V06 starts with seven UNKNOWN states: no route, throw, spawn or safe guard
+ok 379 - R1C V06 starts with seven UNKNOWN states: no route, throw, spawn or safe guard
+  ---
+  duration_ms: 21.997042
+  ...
+# Subtest: R1C shared WX names never permit registry, specs, Journey or reservation cross-instance reuse
+ok 380 - R1C shared WX names never permit registry, specs, Journey or reservation cross-instance reuse
+  ---
+  duration_ms: 49.827125
+  ...
+# Subtest: R1C identity violation fails safety, command, guard and reset closed without reconciliation
+ok 381 - R1C identity violation fails safety, command, guard and reset closed without reconciliation
+  ---
+  duration_ms: 34.565625
+  ...
+# Subtest: R1C Legacy → V06 → Legacy rebuilds everything and revokes stale entry points
+ok 382 - R1C Legacy → V06 → Legacy rebuilds everything and revokes stale entry points
+  ---
+  duration_ms: 51.549958
+  ...
+# Subtest: R1C invalid replacement artifact retains the complete old session
+ok 383 - R1C invalid replacement artifact retains the complete old session
+  ---
+  duration_ms: 3.136
+  ...
+# Subtest: R1C movement, throttle, pending speed and UNKNOWN motion forbid swap/disposal
+ok 384 - R1C movement, throttle, pending speed and UNKNOWN motion forbid swap/disposal
+  ---
+  duration_ms: 15.865625
+  ...
+# Subtest: R1C cleanup failure cannot retain timers, callbacks, cache, reservations or ownership
+ok 385 - R1C cleanup failure cannot retain timers, callbacks, cache, reservations or ownership
+  ---
+  duration_ms: 69.796416
+  ...
+# Subtest: R1C triangle preserves two legs, stop/clear/throw/reverse and refuses branch-to-branch transit
+ok 386 - R1C triangle preserves two legs, stop/clear/throw/reverse and refuses branch-to-branch transit
+  ---
+  duration_ms: 19.020042
+  ...
+# Subtest: R1C default legacy factory and its data remain byte-equivalent after lab sessions
+ok 387 - R1C default legacy factory and its data remain byte-equivalent after lab sessions
+  ---
+  duration_ms: 45.325834
+  ...
+# Subtest: R1C unknown/invalid motion refuses safety and commands without changing state
+ok 388 - R1C unknown/invalid motion refuses safety and commands without changing state
+  ---
+  duration_ms: 38.949209
+  ...
+# Subtest: R1C geometric envelopes refuse a wide vehicle across distinct loop edge IDs
+ok 389 - R1C geometric envelopes refuse a wide vehicle across distinct loop edge IDs
+  ---
+  duration_ms: 36.459542
+  ...
+# Subtest: R1C fourth train cannot gain an invented slot by requesting a configured loop
+ok 390 - R1C fourth train cannot gain an invented slot by requesting a configured loop
+  ---
+  duration_ms: 22.325708
+  ...
+# Subtest: R1C live session timers, cancellation and listeners remain isolated
+ok 391 - R1C live session timers, cancellation and listeners remain isolated
+  ---
+  duration_ms: 47.294417
+  ...
+# Subtest: R1C reservation bounds and owner identity are checked before guard or spawn
+ok 392 - R1C reservation bounds and owner identity are checked before guard or spawn
+  ---
+  duration_ms: 19.525792
+  ...
+# Subtest: R2A-F1 negative: panel cannot throw C13 on actual tick 836 before occupation
+ok 393 - R2A-F1 negative: panel cannot throw C13 on actual tick 836 before occupation
+  ---
+  duration_ms: 109.386875
+  ...
+# Subtest: R2A-F1 negative: device cannot throw C13 on actual tick 836 before occupation
+ok 394 - R2A-F1 negative: device cannot throw C13 on actual tick 836 before occupation
+  ---
+  duration_ms: 64.391791
+  ...
+# Subtest: R2A-F1 negative: guarded stop leaves the full C13 operational margin clear for protected correction
+ok 395 - R2A-F1 negative: guarded stop leaves the full C13 operational margin clear for protected correction
+  ---
+  duration_ms: 95.530417
+  ...
+# Subtest: R2A-F1 v06 1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+ok 396 - R2A-F1 v06 1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+  ---
+  duration_ms: 894.040916
+  ...
+# Subtest: R2A-F1 v06 1: UNKNOWN neighbour at every shared port fails closed in the real step
+ok 397 - R2A-F1 v06 1: UNKNOWN neighbour at every shared port fails closed in the real step
+  ---
+  duration_ms: 281.386083
+  ...
+# Subtest: R2A-F1 v06 -1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+ok 398 - R2A-F1 v06 -1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+  ---
+  duration_ms: 580.889666
+  ...
+# Subtest: R2A-F1 v06 -1: UNKNOWN neighbour at every shared port fails closed in the real step
+ok 399 - R2A-F1 v06 -1: UNKNOWN neighbour at every shared port fails closed in the real step
+  ---
+  duration_ms: 208.157042
+  ...
+# Subtest: R2A-F1 legacy 1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+ok 400 - R2A-F1 legacy 1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+  ---
+  duration_ms: 235.972042
+  ...
+# Subtest: R2A-F1 legacy 1: UNKNOWN neighbour at every shared port fails closed in the real step
+ok 401 - R2A-F1 legacy 1: UNKNOWN neighbour at every shared port fails closed in the real step
+  ---
+  duration_ms: 50.693084
+  ...
+# Subtest: R2A-F1 legacy -1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+ok 402 - R2A-F1 legacy -1: all shared ports, both neighbour states, loco/car, approach/occupied/release/rearm
+  ---
+  duration_ms: 229.144958
+  ...
+# Subtest: R2A-F1 legacy -1: UNKNOWN neighbour at every shared port fails closed in the real step
+ok 403 - R2A-F1 legacy -1: UNKNOWN neighbour at every shared port fails closed in the real step
+  ---
+  duration_ms: 52.835791
+  ...
+# Subtest: R2A-F1 actual accelerated approach with 1 short vehicles stops clear and corrects from either surface
+ok 404 - R2A-F1 actual accelerated approach with 1 short vehicles stops clear and corrects from either surface
+  ---
+  duration_ms: 66.948708
+  ...
+# Subtest: R2A-F1 actual accelerated approach with 3 short vehicles stops clear and corrects from either surface
+ok 405 - R2A-F1 actual accelerated approach with 3 short vehicles stops clear and corrects from either surface
+  ---
+  duration_ms: 67.538125
+  ...
+# Subtest: R2A-F1 legacy: empty railway admits panel/device requests on all units
+ok 406 - R2A-F1 legacy: empty railway admits panel/device requests on all units
+  ---
+  duration_ms: 3.270708
+  ...
+# Subtest: R2A-F1 v06: empty railway admits panel/device requests on all units
+ok 407 - R2A-F1 v06: empty railway admits panel/device requests on all units
+  ---
+  duration_ms: 19.55325
+  ...
+# Subtest: R2A-F1 distant moving train does not cause a phantom C13 approach lock
+ok 408 - R2A-F1 distant moving train does not cause a phantom C13 approach lock
+  ---
+  duration_ms: 18.529083
+  ...
+# Subtest: R2A-F1 UNKNOWN session keeps both surfaces and motion closed until a complete known initialization
+ok 409 - R2A-F1 UNKNOWN session keeps both surfaces and motion closed until a complete known initialization
+  ---
+  duration_ms: 16.394917
+  ...
+# Subtest: R2A A direction 1: full dynamic lap and controlled stop
+ok 410 - R2A A direction 1: full dynamic lap and controlled stop
+  ---
+  duration_ms: 558.665042
+  ...
+# Subtest: R2A A direction -1: full dynamic lap and controlled stop
+ok 411 - R2A A direction -1: full dynamic lap and controlled stop
+  ---
+  duration_ms: 421.83375
+  ...
+# Subtest: R2A B direction 1: full dynamic lap and controlled stop
+ok 412 - R2A B direction 1: full dynamic lap and controlled stop
+  ---
+  duration_ms: 294.258375
+  ...
+# Subtest: R2A B direction -1: full dynamic lap and controlled stop
+ok 413 - R2A B direction -1: full dynamic lap and controlled stop
+  ---
+  duration_ms: 252.496
+  ...
+# Subtest: R2A C direction 1: full dynamic lap and controlled stop
+ok 414 - R2A C direction 1: full dynamic lap and controlled stop
+  ---
+  duration_ms: 243.087125
+  ...
+# Subtest: R2A C direction -1: full dynamic lap and controlled stop
+ok 415 - R2A C direction -1: full dynamic lap and controlled stop
+  ---
+  duration_ms: 221.381667
+  ...
+# Subtest: R2A short locomotive + two cars direction 1: complete C lap, joints, couplers, envelope
+ok 416 - R2A short locomotive + two cars direction 1: complete C lap, joints, couplers, envelope
+  ---
+  duration_ms: 247.44725
+  ...
+# Subtest: R2A short locomotive + two cars direction -1: complete C lap, joints, couplers, envelope
+ok 417 - R2A short locomotive + two cars direction -1: complete C lap, joints, couplers, envelope
+  ---
+  duration_ms: 237.956916
+  ...
+# Subtest: R2A acceleration, cruise, deceleration, immediate STOP, reverse and restart with a short car
+ok 418 - R2A acceleration, cruise, deceleration, immediate STOP, reverse and restart with a short car
+  ---
+  duration_ms: 24.610458
+  ...
+# Subtest: R2A protected misalignment braking direction 1, no boundary crossing, protected correction
+ok 419 - R2A protected misalignment braking direction 1, no boundary crossing, protected correction
+  ---
+  duration_ms: 42.545167
+  ...
+# Subtest: R2A protected misalignment braking direction -1, no boundary crossing, protected correction
+ok 420 - R2A protected misalignment braking direction -1, no boundary crossing, protected correction
+  ---
+  duration_ms: 35.678459
+  ...
+# Subtest: R2A fresh operation safety rejects panel/device during actual approach and occupation on all five loop devices
+ok 421 - R2A fresh operation safety rejects panel/device during actual approach and occupation on all five loop devices
+  ---
+  duration_ms: 742.180042
+  ...
+# Subtest: R2A UNKNOWN forbids any movement tick, clock accumulation and spawn
+ok 422 - R2A UNKNOWN forbids any movement tick, clock accumulation and spawn
+  ---
+  duration_ms: 14.702042
+  ...
+# Subtest: R2A incomplete/nonboolean configuration is rejected atomically before ticks
+ok 423 - R2A incomplete/nonboolean configuration is rejected atomically before ticks
+  ---
+  duration_ms: 16.052042
+  ...
+# Subtest: R2A explicit profile, foreign IDs and foreign Journey fail without movement
+ok 424 - R2A explicit profile, foreign IDs and foreign Journey fail without movement
+  ---
+  duration_ms: 36.436875
+  ...
+# Subtest: R2A speed limits use real clamping; invalid motion never enters stepRailway
+ok 425 - R2A speed limits use real clamping; invalid motion never enters stepRailway
+  ---
+  duration_ms: 18.528125
+  ...
+# Subtest: R2A unavailable endpoint/triangle/yard and overlong consists cannot acquire a movement tick
+ok 426 - R2A unavailable endpoint/triangle/yard and overlong consists cannot acquire a movement tick
+  ---
+  duration_ms: 14.8215
+  ...
+# Subtest: R2A reset and reverse refuse movement or pending throttle; full stop permits a fresh legacy session
+ok 427 - R2A reset and reverse refuse movement or pending throttle; full stop permits a fresh legacy session
+  ---
+  duration_ms: 21.008
+  ...
+# Subtest: R2A cached future history is reconciled by protected command, observations remain read-only
+ok 428 - R2A cached future history is reconciled by protected command, observations remain read-only
+  ---
+  duration_ms: 55.969667
+  ...
+# Subtest: R2A frozen witnesses are sensitive to wrong direction, distance and loop identity
+ok 429 - R2A frozen witnesses are sensitive to wrong direction, distance and loop identity
+  ---
+  duration_ms: 3.72425
+  ...
+# Subtest: R2A independent monitor detects injected coordinate drift and foreign history
+ok 430 - R2A independent monitor detects injected coordinate drift and foreign history
+  ---
+  duration_ms: 14.446792
+  ...
+# Subtest: R2A unreachable N16 in the static ring asset is observed as a cycle, never an invented route
+ok 431 - R2A unreachable N16 in the static ring asset is observed as a cycle, never an invented route
+  ---
+  duration_ms: 17.203875
+  ...
+# Subtest: R2A legacy movement and Legacy → V06 → Legacy lifecycle preserve defaults and revoke callbacks
+ok 432 - R2A legacy movement and Legacy → V06 → Legacy lifecycle preserve defaults and revoke callbacks
+  ---
+  duration_ms: 51.291666
+  ...
+# Subtest: R2A UNKNOWN guard decision itself remains zero-displacement fail-closed
+ok 433 - R2A UNKNOWN guard decision itself remains zero-displacement fail-closed
+  ---
+  duration_ms: 0.161625
+  ...
+# Subtest: R2B1 simultaneous full laps A/B 1/1
+ok 434 - R2B1 simultaneous full laps A/B 1/1
+  ---
+  duration_ms: 1418.156583
+  ...
+# Subtest: R2B1 simultaneous full laps A/B 1/-1
+ok 435 - R2B1 simultaneous full laps A/B 1/-1
+  ---
+  duration_ms: 770.697
+  ...
+# Subtest: R2B1 simultaneous full laps A/B -1/1
+ok 436 - R2B1 simultaneous full laps A/B -1/1
+  ---
+  duration_ms: 750.68875
+  ...
+# Subtest: R2B1 simultaneous full laps A/B -1/-1
+ok 437 - R2B1 simultaneous full laps A/B -1/-1
+  ---
+  duration_ms: 721.714167
+  ...
+# Subtest: R2B1 simultaneous full laps A/C 1/1
+ok 438 - R2B1 simultaneous full laps A/C 1/1
+  ---
+  duration_ms: 730.527583
+  ...
+# Subtest: R2B1 simultaneous full laps A/C 1/-1
+ok 439 - R2B1 simultaneous full laps A/C 1/-1
+  ---
+  duration_ms: 700.397708
+  ...
+# Subtest: R2B1 simultaneous full laps A/C -1/1
+ok 440 - R2B1 simultaneous full laps A/C -1/1
+  ---
+  duration_ms: 692.167459
+  ...
+# Subtest: R2B1 simultaneous full laps A/C -1/-1
+ok 441 - R2B1 simultaneous full laps A/C -1/-1
+  ---
+  duration_ms: 710.301834
+  ...
+# Subtest: R2B1 simultaneous full laps B/C 1/1
+ok 442 - R2B1 simultaneous full laps B/C 1/1
+  ---
+  duration_ms: 686.938666
+  ...
+# Subtest: R2B1 simultaneous full laps B/C 1/-1
+ok 443 - R2B1 simultaneous full laps B/C 1/-1
+  ---
+  duration_ms: 634.797291
+  ...
+# Subtest: R2B1 simultaneous full laps B/C -1/1
+ok 444 - R2B1 simultaneous full laps B/C -1/1
+  ---
+  duration_ms: 614.859625
+  ...
+# Subtest: R2B1 simultaneous full laps B/C -1/-1
+ok 445 - R2B1 simultaneous full laps B/C -1/-1
+  ---
+  duration_ms: 648.159833
+  ...
+# Subtest: R2B1 two consists on A/B
+ok 446 - R2B1 two consists on A/B
+  ---
+  duration_ms: 760.913208
+  ...
+# Subtest: R2B1 two consists on A/C
+ok 447 - R2B1 two consists on A/C
+  ---
+  duration_ms: 839.965291
+  ...
+# Subtest: R2B1 two consists on B/C
+ok 448 - R2B1 two consists on B/C
+  ---
+  duration_ms: 773.839416
+  ...
+# Subtest: R2B1 following 1 cars=false brake
+ok 449 - R2B1 following 1 cars=false brake
+  ---
+  duration_ms: 238.8315
+  ...
+# Subtest: R2B1 following 1 cars=false STOP
+ok 450 - R2B1 following 1 cars=false STOP
+  ---
+  duration_ms: 238.028625
+  ...
+# Subtest: R2B1 following 1 cars=false stationary
+ok 451 - R2B1 following 1 cars=false stationary
+  ---
+  duration_ms: 233.257583
+  ...
+# Subtest: R2B1 following 1 cars=true brake
+ok 452 - R2B1 following 1 cars=true brake
+  ---
+  duration_ms: 267.384375
+  ...
+# Subtest: R2B1 following 1 cars=true STOP
+ok 453 - R2B1 following 1 cars=true STOP
+  ---
+  duration_ms: 259.2085
+  ...
+# Subtest: R2B1 following 1 cars=true stationary
+ok 454 - R2B1 following 1 cars=true stationary
+  ---
+  duration_ms: 258.949375
+  ...
+# Subtest: R2B1 following -1 cars=false brake
+ok 455 - R2B1 following -1 cars=false brake
+  ---
+  duration_ms: 231.88225
+  ...
+# Subtest: R2B1 following -1 cars=false STOP
+ok 456 - R2B1 following -1 cars=false STOP
+  ---
+  duration_ms: 235.304458
+  ...
+# Subtest: R2B1 following -1 cars=false stationary
+ok 457 - R2B1 following -1 cars=false stationary
+  ---
+  duration_ms: 228.298667
+  ...
+# Subtest: R2B1 following -1 cars=true brake
+ok 458 - R2B1 following -1 cars=true brake
+  ---
+  duration_ms: 258.8245
+  ...
+# Subtest: R2B1 following -1 cars=true STOP
+ok 459 - R2B1 following -1 cars=true STOP
+  ---
+  duration_ms: 267.806917
+  ...
+# Subtest: R2B1 following -1 cars=true stationary
+ok 460 - R2B1 following -1 cars=true stationary
+  ---
+  duration_ms: 274.42175
+  ...
+# Subtest: R2B1 reachable opposed trains stop safely and remain deadlocked
+ok 461 - R2B1 reachable opposed trains stop safely and remain deadlocked
+  ---
+  duration_ms: 147.792542
+  ...
+# Subtest: R2B1 opposite departure control progresses
+ok 462 - R2B1 opposite departure control progresses
+  ---
+  duration_ms: 162.923375
+  ...
+# Subtest: R2B1 WX-A state=false direction=1,1
+ok 463 - R2B1 WX-A state=false direction=1,1
+  ---
+  duration_ms: 255.799125
+  ...
+# Subtest: R2B1 WX-A state=false direction=-1,-1
+ok 464 - R2B1 WX-A state=false direction=-1,-1
+  ---
+  duration_ms: 167.176542
+  ...
+# Subtest: R2B1 WX-A state=false direction=1,-1
+ok 465 - R2B1 WX-A state=false direction=1,-1
+  ---
+  duration_ms: 246.366042
+  ...
+# Subtest: R2B1 WX-A state=false direction=-1,1
+ok 466 - R2B1 WX-A state=false direction=-1,1
+  ---
+  duration_ms: 242.619958
+  ...
+# Subtest: R2B1 WX-A state=true direction=1,1
+ok 467 - R2B1 WX-A state=true direction=1,1
+  ---
+  duration_ms: 319.716459
+  ...
+# Subtest: R2B1 WX-A state=true direction=-1,-1
+ok 468 - R2B1 WX-A state=true direction=-1,-1
+  ---
+  duration_ms: 181.600667
+  ...
+# Subtest: R2B1 WX-A state=true direction=1,-1
+ok 469 - R2B1 WX-A state=true direction=1,-1
+  ---
+  duration_ms: 334.571
+  ...
+# Subtest: R2B1 WX-A state=true direction=-1,1
+ok 470 - R2B1 WX-A state=true direction=-1,1
+  ---
+  duration_ms: 332.251125
+  ...
+# Subtest: R2B1 WX-B state=false direction=1,1
+ok 471 - R2B1 WX-B state=false direction=1,1
+  ---
+  duration_ms: 144.781708
+  ...
+# Subtest: R2B1 WX-B state=false direction=-1,-1
+ok 472 - R2B1 WX-B state=false direction=-1,-1
+  ---
+  duration_ms: 233.200167
+  ...
+# Subtest: R2B1 WX-B state=false direction=1,-1
+ok 473 - R2B1 WX-B state=false direction=1,-1
+  ---
+  duration_ms: 230.179292
+  ...
+# Subtest: R2B1 WX-B state=false direction=-1,1
+ok 474 - R2B1 WX-B state=false direction=-1,1
+  ---
+  duration_ms: 151.358291
+  ...
+# Subtest: R2B1 WX-B state=true direction=1,1
+ok 475 - R2B1 WX-B state=true direction=1,1
+  ---
+  duration_ms: 155.679792
+  ...
+# Subtest: R2B1 WX-B state=true direction=-1,-1
+ok 476 - R2B1 WX-B state=true direction=-1,-1
+  ---
+  duration_ms: 267.423792
+  ...
+# Subtest: R2B1 WX-B state=true direction=1,-1
+ok 477 - R2B1 WX-B state=true direction=1,-1
+  ---
+  duration_ms: 288.726541
+  ...
+# Subtest: R2B1 WX-B state=true direction=-1,1
+ok 478 - R2B1 WX-B state=true direction=-1,1
+  ---
+  duration_ms: 170.387958
+  ...
+# Subtest: R2B1 WX-A diamond with two short consists
+ok 479 - R2B1 WX-A diamond with two short consists
+  ---
+  duration_ms: 199.143125
+  ...
+# Subtest: R2B1 WX-B diamond with two short consists
+ok 480 - R2B1 WX-B diamond with two short consists
+  ---
+  duration_ms: 331.307666
+  ...
+# Subtest: R2B1 F1 adjacent-unit stop and protected correction with second moving train
+ok 481 - R2B1 F1 adjacent-unit stop and protected correction with second moving train
+  ---
+  duration_ms: 266.565667
+  ...
+# Subtest: R2B1 owner reservation, fresh release and explicit restart 1
+ok 482 - R2B1 owner reservation, fresh release and explicit restart 1
+  ---
+  duration_ms: 136.094208
+  ...
+# Subtest: R2B1 owner reservation, fresh release and explicit restart -1
+ok 483 - R2B1 owner reservation, fresh release and explicit restart -1
+  ---
+  duration_ms: 140.259667
+  ...
+# Subtest: R2B1 rejected moving proposals rechecked after departure swapped=false immediate=false
+ok 484 - R2B1 rejected moving proposals rechecked after departure swapped=false immediate=false
+  ---
+  duration_ms: 114.6835
+  ...
+# Subtest: R2B1 rejected moving proposals rechecked after departure swapped=false immediate=true
+ok 485 - R2B1 rejected moving proposals rechecked after departure swapped=false immediate=true
+  ---
+  duration_ms: 132.705125
+  ...
+# Subtest: R2B1 rejected moving proposals rechecked after departure swapped=true immediate=false
+ok 486 - R2B1 rejected moving proposals rechecked after departure swapped=true immediate=false
+  ---
+  duration_ms: 112.522875
+  ...
+# Subtest: R2B1 rejected moving proposals rechecked after departure swapped=true immediate=true
+ok 487 - R2B1 rejected moving proposals rechecked after departure swapped=true immediate=true
+  ---
+  duration_ms: 106.77375
+  ...
+# Subtest: R2B1 UNKNOWN blocks admission, both switch surfaces and clock before any transaction
+ok 488 - R2B1 UNKNOWN blocks admission, both switch surfaces and clock before any transaction
+  ---
+  duration_ms: 8.884792
+  ...
+# Subtest: R2B1 incomplete or nonboolean initialization is rejected atomically
+ok 489 - R2B1 incomplete or nonboolean initialization is rejected atomically
+  ---
+  duration_ms: 17.7625
+  ...
+# Subtest: R2B1 exact pair, unique IDs and Journey ownership are mandatory
+ok 490 - R2B1 exact pair, unique IDs and Journey ownership are mandatory
+  ---
+  duration_ms: 9.495333
+  ...
+# Subtest: R2B1 another session Journey never enters clock
+ok 491 - R2B1 another session Journey never enters clock
+  ---
+  duration_ms: 25.941
+  ...
+# Subtest: R2B1 overlapping, cross-track wide and inactive-path admission are rejected
+ok 492 - R2B1 overlapping, cross-track wide and inactive-path admission are rejected
+  ---
+  duration_ms: 13.923042
+  ...
+# Subtest: R2B1 reservation admission and foreign/invalid owners fail closed
+ok 493 - R2B1 reservation admission and foreign/invalid owners fail closed
+  ---
+  duration_ms: 13.380875
+  ...
+# Subtest: R2B1 invalid speed and reversal in motion cannot mutate tick or direction
+ok 494 - R2B1 invalid speed and reversal in motion cannot mutate tick or direction
+  ---
+  duration_ms: 13.69575
+  ...
+# Subtest: R2B1 independent oracle detects teleport, stale occupations, forbidden history and overlap
+ok 495 - R2B1 independent oracle detects teleport, stale occupations, forbidden history and overlap
+  ---
+  duration_ms: 57.358292
+  ...
+# Subtest: R2B1 independent polygon witness recognizes actual crossing and separated rectangles
+ok 496 - R2B1 independent polygon witness recognizes actual crossing and separated rectangles
+  ---
+  duration_ms: 0.276125
+  ...
+# Subtest: R2B1 deterministic numeric traces exclude private session UUID
+ok 497 - R2B1 deterministic numeric traces exclude private session UUID
+  ---
+  duration_ms: 231.633417
+  ...
+# Subtest: R2B1 UNKNOWN two-train core boundary remains fail-closed beyond lab readiness
+ok 498 - R2B1 UNKNOWN two-train core boundary remains fail-closed beyond lab readiness
+  ---
+  duration_ms: 27.883959
+  ...
+# Subtest: R2B2 S1-1_1_1
+ok 499 - R2B2 S1-1_1_1
+  ---
+  duration_ms: 1949.665791
+  ...
+# Subtest: R2B2 S1-1_1_-1
+ok 500 - R2B2 S1-1_1_-1
+  ---
+  duration_ms: 1290.91125
+  ...
+# Subtest: R2B2 S1-1_-1_1
+ok 501 - R2B2 S1-1_-1_1
+  ---
+  duration_ms: 1072.211584
+  ...
+# Subtest: R2B2 S1-1_-1_-1
+ok 502 - R2B2 S1-1_-1_-1
+  ---
+  duration_ms: 1070.002417
+  ...
+# Subtest: R2B2 S1--1_1_1
+ok 503 - R2B2 S1--1_1_1
+  ---
+  duration_ms: 1070.526208
+  ...
+# Subtest: R2B2 S1--1_1_-1
+ok 504 - R2B2 S1--1_1_-1
+  ---
+  duration_ms: 1061.665209
+  ...
+# Subtest: R2B2 S1--1_-1_1
+ok 505 - R2B2 S1--1_-1_1
+  ---
+  duration_ms: 989.913417
+  ...
+# Subtest: R2B2 S1--1_-1_-1
+ok 506 - R2B2 S1--1_-1_-1
+  ---
+  duration_ms: 1011.239
+  ...
+# Subtest: R2B2 S1-cars-1
+ok 507 - R2B2 S1-cars-1
+  ---
+  duration_ms: 1343.967458
+  ...
+# Subtest: R2B2 S1-cars-2
+ok 508 - R2B2 S1-cars-2
+  ---
+  duration_ms: 1686.5585
+  ...
+# Subtest: R2B2 S2-012-moving-0
+ok 509 - R2B2 S2-012-moving-0
+  ---
+  duration_ms: 278.257541
+  ...
+# Subtest: R2B2 S2-012-moving-30
+ok 510 - R2B2 S2-012-moving-30
+  ---
+  duration_ms: 286.759166
+  ...
+# Subtest: R2B2 S2-012-brake-0
+ok 511 - R2B2 S2-012-brake-0
+  ---
+  duration_ms: 262.437125
+  ...
+# Subtest: R2B2 S2-012-brake-30
+ok 512 - R2B2 S2-012-brake-30
+  ---
+  duration_ms: 275.830209
+  ...
+# Subtest: R2B2 S2-012-STOP-0
+ok 513 - R2B2 S2-012-STOP-0
+  ---
+  duration_ms: 261.315375
+  ...
+# Subtest: R2B2 S2-012-STOP-30
+ok 514 - R2B2 S2-012-STOP-30
+  ---
+  duration_ms: 282.408042
+  ...
+# Subtest: R2B2 S2-012-stationary-0
+ok 515 - R2B2 S2-012-stationary-0
+  ---
+  duration_ms: 269.058208
+  ...
+# Subtest: R2B2 S2-012-stationary-30
+ok 516 - R2B2 S2-012-stationary-30
+  ---
+  duration_ms: 268.182292
+  ...
+# Subtest: R2B2 S2-201-moving-0
+ok 517 - R2B2 S2-201-moving-0
+  ---
+  duration_ms: 273.261125
+  ...
+# Subtest: R2B2 S2-201-moving-30
+ok 518 - R2B2 S2-201-moving-30
+  ---
+  duration_ms: 275.309167
+  ...
+# Subtest: R2B2 S2-201-brake-0
+ok 519 - R2B2 S2-201-brake-0
+  ---
+  duration_ms: 250.32575
+  ...
+# Subtest: R2B2 S2-201-brake-30
+ok 520 - R2B2 S2-201-brake-30
+  ---
+  duration_ms: 264.602708
+  ...
+# Subtest: R2B2 S2-201-STOP-0
+ok 521 - R2B2 S2-201-STOP-0
+  ---
+  duration_ms: 255.32025
+  ...
+# Subtest: R2B2 S2-201-STOP-30
+ok 522 - R2B2 S2-201-STOP-30
+  ---
+  duration_ms: 258.873834
+  ...
+# Subtest: R2B2 S2-201-stationary-0
+ok 523 - R2B2 S2-201-stationary-0
+  ---
+  duration_ms: 245.231042
+  ...
+# Subtest: R2B2 S2-201-stationary-30
+ok 524 - R2B2 S2-201-stationary-30
+  ---
+  duration_ms: 256.132
+  ...
+# Subtest: R2B2 S2-120-moving-0
+ok 525 - R2B2 S2-120-moving-0
+  ---
+  duration_ms: 283.660083
+  ...
+# Subtest: R2B2 S2-120-moving-30
+ok 526 - R2B2 S2-120-moving-30
+  ---
+  duration_ms: 289.693667
+  ...
+# Subtest: R2B2 S2-120-brake-0
+ok 527 - R2B2 S2-120-brake-0
+  ---
+  duration_ms: 270.255584
+  ...
+# Subtest: R2B2 S2-120-brake-30
+ok 528 - R2B2 S2-120-brake-30
+  ---
+  duration_ms: 263.879875
+  ...
+# Subtest: R2B2 S2-120-STOP-0
+ok 529 - R2B2 S2-120-STOP-0
+  ---
+  duration_ms: 251.085
+  ...
+# Subtest: R2B2 S2-120-STOP-30
+ok 530 - R2B2 S2-120-STOP-30
+  ---
+  duration_ms: 265.73725
+  ...
+# Subtest: R2B2 S2-120-stationary-0
+ok 531 - R2B2 S2-120-stationary-0
+  ---
+  duration_ms: 245.928292
+  ...
+# Subtest: R2B2 S2-120-stationary-30
+ok 532 - R2B2 S2-120-stationary-30
+  ---
+  duration_ms: 256.973208
+  ...
+# Subtest: R2B2 S2-cars-1
+ok 533 - R2B2 S2-cars-1
+  ---
+  duration_ms: 290.108833
+  ...
+# Subtest: R2B2 S2-cars--1
+ok 534 - R2B2 S2-cars--1
+  ---
+  duration_ms: 290.666125
+  ...
+# Subtest: R2B2 S3-WX-A-false-1_1
+ok 535 - R2B2 S3-WX-A-false-1_1
+  ---
+  duration_ms: 408.49
+  ...
+# Subtest: R2B2 S3-WX-A-false--1_-1
+ok 536 - R2B2 S3-WX-A-false--1_-1
+  ---
+  duration_ms: 269.213791
+  ...
+# Subtest: R2B2 S3-WX-A-false-1_-1
+ok 537 - R2B2 S3-WX-A-false-1_-1
+  ---
+  duration_ms: 387.602834
+  ...
+# Subtest: R2B2 S3-WX-A-false--1_1
+ok 538 - R2B2 S3-WX-A-false--1_1
+  ---
+  duration_ms: 366.985458
+  ...
+# Subtest: R2B2 S3-WX-A-true-1_1
+ok 539 - R2B2 S3-WX-A-true-1_1
+  ---
+  duration_ms: 479.874209
+  ...
+# Subtest: R2B2 S3-WX-A-true--1_-1
+ok 540 - R2B2 S3-WX-A-true--1_-1
+  ---
+  duration_ms: 258.037
+  ...
+# Subtest: R2B2 S3-WX-A-true-1_-1
+ok 541 - R2B2 S3-WX-A-true-1_-1
+  ---
+  duration_ms: 495.122167
+  ...
+# Subtest: R2B2 S3-WX-A-true--1_1
+ok 542 - R2B2 S3-WX-A-true--1_1
+  ---
+  duration_ms: 491.495
+  ...
+# Subtest: R2B2 S3-WX-B-false-1_1
+ok 543 - R2B2 S3-WX-B-false-1_1
+  ---
+  duration_ms: 228.465125
+  ...
+# Subtest: R2B2 S3-WX-B-false--1_-1
+ok 544 - R2B2 S3-WX-B-false--1_-1
+  ---
+  duration_ms: 344.180209
+  ...
+# Subtest: R2B2 S3-WX-B-false-1_-1
+ok 545 - R2B2 S3-WX-B-false-1_-1
+  ---
+  duration_ms: 348.733375
+  ...
+# Subtest: R2B2 S3-WX-B-false--1_1
+ok 546 - R2B2 S3-WX-B-false--1_1
+  ---
+  duration_ms: 239.497875
+  ...
+# Subtest: R2B2 S3-WX-B-true-1_1
+ok 547 - R2B2 S3-WX-B-true-1_1
+  ---
+  duration_ms: 213.270792
+  ...
+# Subtest: R2B2 S3-WX-B-true--1_-1
+ok 548 - R2B2 S3-WX-B-true--1_-1
+  ---
+  duration_ms: 371.356875
+  ...
+# Subtest: R2B2 S3-WX-B-true-1_-1
+ok 549 - R2B2 S3-WX-B-true-1_-1
+  ---
+  duration_ms: 391.609291
+  ...
+# Subtest: R2B2 S3-WX-B-true--1_1
+ok 550 - R2B2 S3-WX-B-true--1_1
+  ---
+  duration_ms: 225.814917
+  ...
+# Subtest: R2B2 S3-WX-A-cars
+ok 551 - R2B2 S3-WX-A-cars
+  ---
+  duration_ms: 283.537334
+  ...
+# Subtest: R2B2 S3-WX-A-perturb--0.01
+ok 552 - R2B2 S3-WX-A-perturb--0.01
+  ---
+  duration_ms: 462.374667
+  ...
+# Subtest: R2B2 S3-WX-A-perturb--0.001
+ok 553 - R2B2 S3-WX-A-perturb--0.001
+  ---
+  duration_ms: 465.422833
+  ...
+# Subtest: R2B2 S3-WX-A-perturb-0.001
+ok 554 - R2B2 S3-WX-A-perturb-0.001
+  ---
+  duration_ms: 462.348125
+  ...
+# Subtest: R2B2 S3-WX-A-perturb-0.01
+ok 555 - R2B2 S3-WX-A-perturb-0.01
+  ---
+  duration_ms: 478.448875
+  ...
+# Subtest: R2B2 S3-WX-B-cars
+ok 556 - R2B2 S3-WX-B-cars
+  ---
+  duration_ms: 461.457042
+  ...
+# Subtest: R2B2 S3-WX-B-perturb--0.01
+ok 557 - R2B2 S3-WX-B-perturb--0.01
+  ---
+  duration_ms: 208.131791
+  ...
+# Subtest: R2B2 S3-WX-B-perturb--0.001
+ok 558 - R2B2 S3-WX-B-perturb--0.001
+  ---
+  duration_ms: 205.362666
+  ...
+# Subtest: R2B2 S3-WX-B-perturb-0.001
+ok 559 - R2B2 S3-WX-B-perturb-0.001
+  ---
+  duration_ms: 207.443208
+  ...
+# Subtest: R2B2 S3-WX-B-perturb-0.01
+ok 560 - R2B2 S3-WX-B-perturb-0.01
+  ---
+  duration_ms: 207.515583
+  ...
+# Subtest: R2B2 S3-WX-A-queued-three
+ok 561 - R2B2 S3-WX-A-queued-three
+  ---
+  duration_ms: 488.971667
+  ...
+# Subtest: R2B2 S3-WX-B-queued-three
+ok 562 - R2B2 S3-WX-B-queued-three
+  ---
+  duration_ms: 244.400375
+  ...
+# Subtest: R2B2 S4-F1
+ok 563 - R2B2 S4-F1
+  ---
+  duration_ms: 395.314333
+  ...
+# Subtest: R2B2 S5-reservations
+ok 564 - R2B2 S5-reservations
+  ---
+  duration_ms: 179.573959
+  ...
+# Subtest: R2B2 S5-UNKNOWN
+ok 565 - R2B2 S5-UNKNOWN
+  ---
+  duration_ms: 36.286917
+  ...
+# Subtest: R2B2 S5-near-0.0001-012
+ok 566 - R2B2 S5-near-0.0001-012
+  ---
+  duration_ms: 45.309
+  ...
+# Subtest: R2B2 S5-near-0.0001-210
+ok 567 - R2B2 S5-near-0.0001-210
+  ---
+  duration_ms: 33.34825
+  ...
+# Subtest: R2B2 S5-near-0.001-012
+ok 568 - R2B2 S5-near-0.001-012
+  ---
+  duration_ms: 33.403792
+  ...
+# Subtest: R2B2 S5-near-0.001-210
+ok 569 - R2B2 S5-near-0.001-210
+  ---
+  duration_ms: 33.1655
+  ...
+# Subtest: R2B2 S5-near-0.01-012
+ok 570 - R2B2 S5-near-0.01-012
+  ---
+  duration_ms: 32.841792
+  ...
+# Subtest: R2B2 S5-near-0.01-210
+ok 571 - R2B2 S5-near-0.01-210
+  ---
+  duration_ms: 31.854208
+  ...
+# Subtest: R2B2 S5-near-0.1-012
+ok 572 - R2B2 S5-near-0.1-012
+  ---
+  duration_ms: 31.710333
+  ...
+# Subtest: R2B2 S5-near-0.1-210
+ok 573 - R2B2 S5-near-0.1-210
+  ---
+  duration_ms: 32.347875
+  ...
+# Subtest: R2B2 third admission validates entire consist, position, route, reservation and all other trains atomically
+ok 574 - R2B2 third admission validates entire consist, position, route, reservation and all other trains atomically
+  ---
+  duration_ms: 20.059167
+  ...
+# Subtest: R2B2 missing third and foreign IDs/Journeys refuse transaction without partial movement
+ok 575 - R2B2 missing third and foreign IDs/Journeys refuse transaction without partial movement
+  ---
+  duration_ms: 92.701042
+  ...
+# Subtest: R2B2 UNKNOWN readiness refuses all three admissions, surfaces and clock
+ok 576 - R2B2 UNKNOWN readiness refuses all three admissions, surfaces and clock
+  ---
+  duration_ms: 14.5465
+  ...
+# Subtest: R2B2 reset/rollback only after explicit STOP; invalid replacement preserves context
+ok 577 - R2B2 reset/rollback only after explicit STOP; invalid replacement preserves context
+  ---
+  duration_ms: 18.638792
+  ...
+# Subtest: R2B2 reservation ownership and invalid ranges cannot mutate context
+ok 578 - R2B2 reservation ownership and invalid ranges cannot mutate context
+  ---
+  duration_ms: 15.613709
+  ...
+# Subtest: R2B2 oracle detects corruption of the third consist and returns prior/current/inputs
+ok 579 - R2B2 oracle detects corruption of the third consist and returns prior/current/inputs
+  ---
+  duration_ms: 82.66725
+  ...
+# Subtest: R2B2 near-touch traces are deterministic
+ok 580 - R2B2 near-touch traces are deterministic
+  ---
+  duration_ms: 76.515125
+  ...
+# Subtest: progressive perspective zoom preserves target and viewing direction, with distance limits
+ok 581 - progressive perspective zoom preserves target and viewing direction, with distance limits
+  ---
+  duration_ms: 4.148833
+  ...
+# Subtest: zoom cancels follow while home and follow use the existing navigation presets
+ok 582 - zoom cancels follow while home and follow use the existing navigation presets
+  ---
+  duration_ms: 4.734709
+  ...
+# Subtest: pan and orbit modes support mouse and single touch while retaining pinch and right-button pan
+ok 583 - pan and orbit modes support mouse and single touch while retaining pinch and right-button pan
+  ---
+  duration_ms: 0.558625
+  ...
+# Subtest: zero distance remains finite and orthographic zoom has equivalent limits
+ok 584 - zero distance remains finite and orthographic zoom has equivalent limits
+  ---
+  duration_ms: 0.673458
+  ...
+# Subtest: toolbar buttons mount accessibly, reflect follow state and remove listeners on dispose
+ok 585 - toolbar buttons mount accessibly, reflect follow state and remove listeners on dispose
+  ---
+  duration_ms: 0.271125
+  ...
+# Subtest: zone planning is deterministic and does not modify track geometry
+ok 586 - zone planning is deterministic and does not modify track geometry
+  ---
+  duration_ms: 42.513417
+  ...
+# Subtest: farmhouse and goods office footprints have full railway clearance
+ok 587 - farmhouse and goods office footprints have full railway clearance
+  ---
+  duration_ms: 337.523334
+  ...
+# Subtest: yard props respect running tracks, moving switches and building footprints
+ok 588 - yard props respect running tracks, moving switches and building footprints
+  ---
+  duration_ms: 5.40125
+  ...
+# Subtest: vineyard follows existing hills without invading railway or roads
+ok 589 - vineyard follows existing hills without invading railway or roads
+  ---
+  duration_ms: 27.061833
+  ...
+# Subtest: all four buffers coincide with real canonical terminals without invented extensions
+ok 590 - all four buffers coincide with real canonical terminals without invented extensions
+  ---
+  duration_ms: 0.250584
+  ...
+# Subtest: passengers remain N-scale and on the reserved passenger platform
+ok 591 - passengers remain N-scale and on the reserved passenger platform
+  ---
+  duration_ms: 0.411875
+  ...
+1..591
+# tests 591
+# suites 0
+# pass 591
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 36173.427917

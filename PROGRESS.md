@@ -1,3 +1,18 @@
+# L03-A — Reading I10sa: audit offline completato
+
+29 novembre 2026. Big Boy accettata dall'utente; autorizzata esclusivamente L03-A.
+Branch `codex/rolling-stock-l03-reading-i10sa`, base main `18839dc32a9924c79578dbe81ad2567b40986ea2`.
+GLB verificato: 112 mesh / 436.066 triangoli del veicolo; binario sorgente separato,
+nessuna clip. Tender e parti mobili individuati; scala fisica, pivot e cinematica
+restano da qualificare. Metadati CC BY-NC 4.0. Nessun cambiamento runtime.
+591 test Node, 9 Python/JMRI, build e audit Blender PASS; browser/performance
+NOT VERIFIED. Rapporto: [L03-A](docs/_active/rolling-stock/evidence/L03-A/README.md).
+Checkpoint remoto sul solo branch dedicato, SHA comunicato nella consegna.
+**Prossima azione unica:** attendere approvazione L03-B, prototipo isolato.
+Le sezioni seguenti sono storico e non autorizzano ulteriori attività.
+
+---
+
 # L02-J — Big Boy · correzione Follow in curva
 
 29 novembre 2026. Corretto il riferimento della camera Big Boy: corda simmetrica
