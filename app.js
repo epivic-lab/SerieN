@@ -30,7 +30,7 @@ import { LEGACY_BUILDINGS } from "./src/scenic-plan.js";
 import { mountViewControls } from "./src/view-controls.js";
 import { couplingDistance } from "./src/consist.js";
 import { railGeometry } from "./src/rail-profile.js";
-import { navigation, CAMERA_PRESETS } from "./src/navigation.js";
+import { navigation, CAMERA_PRESETS, followingJourneyPose } from "./src/navigation.js";
 import { QualityController } from "./src/quality.js";
 
 import { locomotiveDetails, steam } from "./src/rolling-stock-art.js";
@@ -440,7 +440,8 @@ function renderVehicles() {
     const vehicles=[t.group,...t.carObjs];
     for(let i=0;i<vehicles.length;i++) {
       const group=vehicles[i],coordinate=t.journey.position-layout.offsets[i],pose=vehiclePose(t.journey,coordinate,group);
-      if(i===0 && t.id===selected)selectedPoint=pose;
+      if(i===0 && t.id===selected)selectedPoint=t.modelKey==='big-boy'
+        ? followingJourneyPose(t.journey,coordinate,pose) : pose;
       if(i){group.visible=true;if(group.br01Gear)group.br01Gear.member.rotation.y=0;}
       group.position.set(pose.x,profile.railTop,pose.z);
       group.rotation.y=pose.angle;

@@ -1,4 +1,33 @@
+# L02-J — Big Boy · correzione Follow in curva
+
+29 novembre 2026. Corretto il riferimento della camera Big Boy: corda simmetrica
+32 mm al posto della tangente locale, senza cambiare posa del modello o fisica.
+Test numerici e Chrome Legacy/V06 avanti/indietro/STOP PASS; prove, suite,
+invarianti e limiti nel [rapporto L02-J](../../rolling-stock/evidence/L02-J/README.md).
+Branch `codex/rolling-stock-l02-big-boy`, base `ece2bc3`. La correzione non è
+ancora pubblicata sul sito. Checkpoint remoto parte della consegna.
+
+**Prossima azione unica:** approvazione L02-K, integrazione tramite PR e
+pubblicazione della correzione. Nessun merge/deploy autorizzato in L02-J.
+
+---
+
 # Serie N — Stato integrazione rotabili
+
+## L02-I — Big Boy · attività conclusa
+
+28 novembre 2026. Verifica tecnica post-rilascio PASS: 16 test mirati, 9 JMRI,
+build e riscontro pubblico dei byte. Main pubblicato `4809567631f273bde0f96231671f8dbd55f6e381`.
+Nessuna modifica al simulatore, nessun nuovo merge/deploy in I.
+
+[Handoff permanente](../../rolling-stock/BIG_BOY_FINAL_REPORT.md) ·
+[Verbale ed evidenze finali](../../rolling-stock/evidence/L02-I/README.md).
+Nessuna sottofase successiva prevista. **Tutte le sezioni L02 precedenti sono
+archivio storico e non costituiscono gate o richieste di approvazione attivi.**
+L'autorizzazione a I non viene descritta come collaudo manuale indipendente mai osservato.
+
+---
+
 
 ## L02-H — Big Boy · handoff di rilascio
 

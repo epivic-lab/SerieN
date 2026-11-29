@@ -1,3 +1,31 @@
+# L02-J — Big Boy · correzione Follow in curva
+
+29 novembre 2026. Corretto il riferimento della camera Big Boy: corda simmetrica
+32 mm al posto della tangente locale, senza cambiare posa del modello o fisica.
+Test numerici e Chrome Legacy/V06 avanti/indietro/STOP PASS; prove, suite,
+invarianti e limiti nel [rapporto L02-J](docs/rolling-stock/evidence/L02-J/README.md).
+Branch `codex/rolling-stock-l02-big-boy`, base `ece2bc3`. La correzione non è
+ancora pubblicata sul sito. Checkpoint remoto parte della consegna.
+
+**Prossima azione unica:** approvazione L02-K, integrazione tramite PR e
+pubblicazione della correzione. Nessun merge/deploy autorizzato in L02-J.
+
+---
+
+# L02-I — Big Boy · chiusura post-rilascio (28 novembre 2026)
+
+PASS: versione pubblica invariata e corrispondente alla build, 16 test mirati,
+9 JMRI e build. Rilascio su main `4809567631f273bde0f96231671f8dbd55f6e381`,
+[PR #29](https://github.com/epivic-lab/SerieN/pull/29), Pages pubblicato e verificato.
+L02-I modifica soltanto documentazione/evidenze sul branch dedicato; nessun nuovo deploy.
+[Rapporto permanente](docs/rolling-stock/BIG_BOY_FINAL_REPORT.md) ·
+[Verbale finale](docs/rolling-stock/evidence/L02-I/README.md).
+
+**Prossima azione:** nessuna attività Big Boy pendente; attendere una nuova richiesta.
+Le sezioni successive sono archivio storico, non autorizzazioni o gate attivi.
+
+---
+
 # L02-H — Big Boy · qualifica del rilascio
 
 Audit tecnico PASS: 589 test generali, 11 cinematici, 9 JMRI e build. Pacchetto
