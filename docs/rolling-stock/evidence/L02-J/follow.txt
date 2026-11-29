@@ -1,0 +1,22 @@
+TAP version 13
+# {"scenario":"legacy","samples":55666,"rawMaxDegrees":0.11479649440422358,"fixedMaxDegrees":0.05841862185001646}
+# {"scenario":"v06","samples":53746,"rawMaxDegrees":0.7572765457760039,"fixedMaxDegrees":0.09259111650064977}
+# Subtest: Big Boy Follow: legacy curve vertices stay continuous forward/reverse without moving the railway
+ok 1 - Big Boy Follow: legacy curve vertices stay continuous forward/reverse without moving the railway
+  ---
+  duration_ms: 109.7385
+  ...
+# Subtest: Big Boy Follow: v06 curve vertices stay continuous forward/reverse without moving the railway
+ok 2 - Big Boy Follow: v06 curve vertices stay continuous forward/reverse without moving the railway
+  ---
+  duration_ms: 97.618541
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 373.440375

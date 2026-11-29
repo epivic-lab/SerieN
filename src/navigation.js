@@ -36,6 +36,14 @@ const standardElevation = Math.atan2(272, Math.hypot(260, 210));
 const followRadius = Math.hypot(260, 210, 272);
 const followKeys = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "a", "z"]);
 
+// Camera-only heading across polyline vertices; never changes the vehicle pose
+// or Journey. The symmetric chord also works in reverse, without time lag.
+function followingJourneyPose(journey, at, pose) {
+  const rear = journey.locate(at - 16), front = journey.locate(at + 16);
+  const dx = front.x - rear.x, dz = front.z - rear.z;
+  return {...pose, angle: Math.hypot(dx, dz) > 1e-6 ? -Math.atan2(dz, dx) : pose.angle};
+}
+
 function followingView(pose, azimuthOffset = 0, elevationOffset = 0, radius = followRadius) {
   if (!pose || !Number.isFinite(pose.x) || !Number.isFinite(pose.z)) return null;
   const bearing = finite(pose.angle, 0) + Math.atan2(-260, 210) + azimuthOffset;
@@ -156,6 +164,7 @@ function navigation(camera, controls, options = {}) {
 export {
   CAMERA_PRESETS,
   followingView,
+  followingJourneyPose,
   navigation,
   safeView
 };
