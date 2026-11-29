@@ -1,5 +1,15 @@
 # Union Pacific Big Boy — rapporto permanente L02
 
+## Aggiornamento 29 novembre 2026 — Follow in curva
+
+Correzione L02-J pubblicata con L02-K tramite [PR #30](https://github.com/epivic-lab/SerieN/pull/30).
+Main `18839dc32a9924c79578dbe81ad2567b40986ea2`; CI, Pages e riscontro pubblico
+PASS. Orientamento camera Big Boy continuo su corda 32 mm, modello articolato,
+tracciato e fisica invariati. [Rapporto del rilascio](evidence/L02-K/README.md).
+Attendere riscontro dell'utente; nessuna ulteriore sottofase prevista.
+
+---
+
 27 novembre 2026. Repository `epivic-lab/SerieN`. Sottofasi L02-A–G raccolte nella
 consegna L02-H, autorizzata dalla Regia per audit, PR e rilascio controllato.
 

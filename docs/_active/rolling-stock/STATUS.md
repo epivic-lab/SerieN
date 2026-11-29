@@ -1,3 +1,17 @@
+# L02-K — Follow Big Boy pubblicato e verificato
+
+29 novembre 2026. PASS: PR #30 integrata, CI e Pages riusciti, bundle pubblico,
+asset e service worker verificati contro build. Main pubblicato
+`18839dc32a9924c79578dbe81ad2567b40986ea2`, sorgente `c12042f`.
+12 test mirati e build ripetuti PASS; gate completi CI/deploy PASS.
+[Rilascio, prove e limiti](../../rolling-stock/evidence/L02-K/README.md).
+Checkpoint documentale sul branch `codex/rolling-stock-l02-big-boy`.
+
+**Prossima azione unica:** attendere riscontro visivo dell'utente. Nessuna nuova
+fase prevista; sezioni precedenti storiche, autorizzazione L02-K esaurita.
+
+---
+
 # L02-J — Big Boy · correzione Follow in curva
 
 29 novembre 2026. Corretto il riferimento della camera Big Boy: corda simmetrica
